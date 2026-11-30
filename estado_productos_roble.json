@@ -5036,12 +5036,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-jpg-la-belle-paradise-garden-edp-100ml.html",
       "en_stock": true
     },
-    "tst-loewe-solo-ella-elixir-100-ml": {
-      "nombre": "TST LOEWE SOLO ELLA ELIXIR 100 ML",
-      "precio": "79,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-solo-ella-elixir-100-ml.html",
-      "en_stock": true
-    },
     "tst-ralph-lauren-ralph-edt-50-ml": {
       "nombre": "TST RALPH LAUREN RALPH EDT 50 ML",
       "precio": "29,00 €",
@@ -6330,6 +6324,12 @@
       "nombre": "TST BURBERRY MY BURBERRY EDP 90 ML",
       "precio": "53,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-burberry-my-burberry-edp-90-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-cacharel-amor-amor-edt-100-ml-tst": {
+      "nombre": "TST CACHAREL  AMOR AMOR EDT 100 ML",
+      "precio": "24,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-cacharel-amor-amor-edt-100-ml-tst.html",
       "en_stock": true
     },
     "tst-calvin-klein-ck-be-edt-100ml": {
