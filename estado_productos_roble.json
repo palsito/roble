@@ -1,5 +1,11 @@
 {
   "https://elrobleperfumado.com/perfumes-nicho": {
+    "tst-tom-ford-fougere-d-argent-edp-50-ml": {
+      "nombre": "TST TOM FORD FOUGERE D'ARGENT EDP 50 ML",
+      "precio": "165,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tom-ford-fougere-d-argent-edp-50-ml.html",
+      "en_stock": true
+    },
     "mancera-vetiver-sensuel-edp-60-ml-regular": {
       "nombre": "MANCERA VETIVER SENSUEL EDP 60 ML REGULAR",
       "precio": "59,00 €",
@@ -64,12 +70,6 @@
       "nombre": "TST FRANCESCA BIANCHI THE MARINER'S RHYME EXTRAIT DE PARFUM 30 ML",
       "precio": "69,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-francesca-bianchi-the-mariner-s-rhyme-extrait-de-parfum-30-ml.html",
-      "en_stock": true
-    },
-    "rosendo-mateu-10-edp-100-ml-regular": {
-      "nombre": "ROSENDO MATEU 10 EDP 100 ML REGULAR",
-      "precio": "99,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-10-edp-100-ml-regular.html",
       "en_stock": true
     }
   },
@@ -480,6 +480,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-tom-ford-fougere-d-argent-edp-50-ml": {
+      "nombre": "TST TOM FORD FOUGERE D'ARGENT EDP 50 ML",
+      "precio": "165,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tom-ford-fougere-d-argent-edp-50-ml.html",
+      "en_stock": true
+    },
     "tst-moschino-toy-boy-2-edp-100-ml": {
       "nombre": "TST MOSCHINO TOY BOY 2 EDP 100 ML",
       "precio": "42,00 €",
@@ -1614,6 +1620,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-tom-ford-oud-minerale-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-tom-ford-black-orchid-edp-100-ml": {
+      "nombre": "TST TOM FORD BLACK ORCHID EDP 100 ML",
+      "precio": "119,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-tom-ford-black-orchid-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-armani-prive-magenta-tanzanite-edp-100-ml": {
       "nombre": "TST ARMANI PRIVE MAGENTA TANZANITE EDP 100 ML",
       "precio": "164,00 €",
@@ -1918,6 +1930,18 @@
       "nombre": "THAUY NAKTH EDP 100 ML REGULAR NUEVA PRESENTACION",
       "precio": "78,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/thauy-nakth-edp-100-ml-regular-nueva-presentacion.html",
+      "en_stock": true
+    },
+    "tst-tom-ford-ombre-leather-parfum-100-ml": {
+      "nombre": "TST TOM FORD OMBRE LEATHER PARFUM 100 ML",
+      "precio": "135,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-tom-ford-ombre-leather-parfum-100-ml.html",
+      "en_stock": true
+    },
+    "tst-tom-ford-tobacco-vanille-edp-50-ml": {
+      "nombre": "TST TOM FORD TOBACCO VANILLE EDP 50 ML",
+      "precio": "165,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-tom-ford-tobacco-vanille-edp-50-ml.html",
       "en_stock": true
     },
     "tst-mancera-cosmic-pepper-edp-120-ml": {
@@ -3086,6 +3110,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-tom-ford-fougere-d-argent-edp-50-ml": {
+      "nombre": "TST TOM FORD FOUGERE D'ARGENT EDP 50 ML",
+      "precio": "165,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tom-ford-fougere-d-argent-edp-50-ml.html",
+      "en_stock": true
+    },
     "tst-elizabeth-arden-white-tea-eau-faiche-edt-100-ml": {
       "nombre": "TST ELIZABETH ARDEN WHITE TEA EAU FAICHE EDT 100 ML",
       "precio": "15,00 €",
