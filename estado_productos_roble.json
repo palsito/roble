@@ -18,12 +18,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
       "en_stock": true
     },
-    "mancera-saharian-wind-edp-60-ml-regular": {
-      "nombre": "MANCERA SAHARIAN WIND EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-saharian-wind-edp-60-ml-regular.html",
-      "en_stock": true
-    },
     "mancera-soleil-d-italie-edp-60-ml-regular": {
       "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
       "precio": "54,00 €",
@@ -70,6 +64,12 @@
       "nombre": "TST FRANCESCA BIANCHI THE MARINER'S RHYME EXTRAIT DE PARFUM 30 ML",
       "precio": "69,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-francesca-bianchi-the-mariner-s-rhyme-extrait-de-parfum-30-ml.html",
+      "en_stock": true
+    },
+    "rosendo-mateu-10-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 10 EDP 100 ML REGULAR",
+      "precio": "99,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-10-edp-100-ml-regular.html",
       "en_stock": true
     }
   },
@@ -412,12 +412,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
       "en_stock": true
     },
-    "mancera-saharian-wind-edp-60-ml-regular": {
-      "nombre": "MANCERA SAHARIAN WIND EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-saharian-wind-edp-60-ml-regular.html",
-      "en_stock": true
-    },
     "mancera-soleil-d-italie-edp-60-ml-regular": {
       "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
       "precio": "54,00 €",
@@ -477,6 +471,12 @@
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-premiere-note-lys-toscana-edp-100-ml.html",
       "en_stock": true
+    },
+    "tst-premiere-note-rosa-damas-edp-100-ml": {
+      "nombre": "TST PREMIERE NOTE ROSA DAMAS EDP 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-premiere-note-rosa-damas-edp-100-ml.html",
+      "en_stock": true
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
@@ -502,12 +502,6 @@
       "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
       "precio": "49,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
-      "en_stock": true
-    },
-    "mancera-saharian-wind-edp-60-ml-regular": {
-      "nombre": "MANCERA SAHARIAN WIND EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-saharian-wind-edp-60-ml-regular.html",
       "en_stock": true
     },
     "mancera-choco-violette-edp-60-ml-regular": {
@@ -3144,12 +3138,6 @@
       "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
       "precio": "49,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
-      "en_stock": true
-    },
-    "mancera-saharian-wind-edp-60-ml-regular": {
-      "nombre": "MANCERA SAHARIAN WIND EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-saharian-wind-edp-60-ml-regular.html",
       "en_stock": true
     },
     "mancera-soleil-d-italie-edp-60-ml-regular": {
