@@ -1434,6 +1434,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-simone-andreoli-fico-nero-edp-intense-100-ml.html",
       "en_stock": true
     },
+    "tst-christian-dior-homme-sport-edt-125-mls": {
+      "nombre": "TST CHRISTIAN DIOR HOMME SPORT EDT 125 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-christian-dior-homme-sport-edt-125-mls.html",
+      "en_stock": true
+    },
     "tst-jimmy-choo-man-extreme-edp-100-ml": {
       "nombre": "TST JIMMY CHOO MAN EXTREME EDP 100 ML",
       "precio": "35,00 €",
@@ -2274,6 +2280,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/eight-bob-champs-de-provence-edp-100-ml-regular.html",
       "en_stock": true
     },
+    "tst-calvin-klein-ck-one-edt-100-ml": {
+      "nombre": "TST CALVIN KLEIN CK ONE EDT 100 ML",
+      "precio": "19,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-calvin-klein-ck-one-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-chanel-allure-homme-sport-cologne-edt-100-ml": {
       "nombre": "TST CHANEL  ALLURE HOMME SPORT COLOGNE EDT 100 ML",
       "precio": "89,00 €",
@@ -2386,6 +2398,12 @@
       "nombre": "TST TIZIANA TERENZI LAUDANO NERO EXTRAIT DE PARFUM 100 ML",
       "precio": "110,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tiziana-terenzi-laudano-nero-extrait-de-parfum-100-ml.html",
+      "en_stock": true
+    },
+    "tst-montale-arabians-tonka-edp-100-ml": {
+      "nombre": "TST MONTALE ARABIANS TONKA EDP 100 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-arabians-tonka-edp-100-ml.html",
       "en_stock": true
     },
     "tst-montale-paris-intense-cafe-edp-100-ml": {
@@ -3008,6 +3026,18 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-valentino-donna-born-in-roma-coral-fantasy-edp-100-ml": {
+      "nombre": "TST VALENTINO DONNA BORN IN ROMA CORAL FANTASY EDP 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-valentino-donna-born-in-roma-coral-fantasy-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-dolce-gabbana-your-devotion-edp-intense-100-ml": {
+      "nombre": "TST DOLCE & GABBANA YOUR DEVOTION EDP INTENSE 100 ML",
+      "precio": "75,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-dolce-gabbana-your-devotion-edp-intense-100-ml.html",
+      "en_stock": true
+    },
     "mancera-vetiver-sensuel-edp-60-ml-regular": {
       "nombre": "MANCERA VETIVER SENSUEL EDP 60 ML REGULAR",
       "precio": "59,00 €",
@@ -5180,6 +5210,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-hindu-kush-edp-60-ml-regular.html",
       "en_stock": true
     },
+    "tst-calvin-klein-ck-one-edt-100-ml": {
+      "nombre": "TST CALVIN KLEIN CK ONE EDT 100 ML",
+      "precio": "19,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-calvin-klein-ck-one-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-tous-love-me-onyx-parfum-90-ml": {
       "nombre": "TST TOUS LOVE ME ONYX PARFUM 90 ML",
       "precio": "39,00 €",
@@ -6384,6 +6420,12 @@
       "nombre": "TST TOUS TOUS EDP 90 ML",
       "precio": "34,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tous-tous-edp-90-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-versace-bright-crystal-edt-90-ml-tst": {
+      "nombre": "TST VERSACE BRIGHT CRYSTAL EDT 90 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-bright-crystal-edt-90-ml-tst.html",
       "en_stock": true
     }
   }
