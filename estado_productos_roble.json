@@ -546,12 +546,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-10-edp-100-ml-regular.html",
       "en_stock": true
     },
-    "lorenzo-sweet-xplosion-exdp-50-ml-regular": {
-      "nombre": "LORENZO SWEET XPLOSION ExDP 50 ML REGULAR",
-      "precio": "99,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/lorenzo-sweet-xplosion-exdp-50-ml-regular.html",
-      "en_stock": true
-    },
     "tst-moschino-forever-sailing-edt-100-ml": {
       "nombre": "TST MOSCHINO FOREVER SAILING EDT 100 ML",
       "precio": "33,00 €",
@@ -2482,6 +2476,12 @@
       "nombre": "TST LOEWE ESENCIA POUR HOMME EDT 100 ML NUEVO FORMATO",
       "precio": "69,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-loewe-esencia-pour-homme-edt-100-ml-nuevo-formato.html",
+      "en_stock": true
+    },
+    "tst-givenchy-gentleman-boisee-edp-100-ml": {
+      "nombre": "TST GIVENCHY GENTLEMAN BOISEE EDP 100 ML",
+      "precio": "45,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-givenchy-gentleman-boisee-edp-100-ml.html",
       "en_stock": true
     },
     "tst-hermes-l-ombre-des-merveilles-edp-100-ml": {
