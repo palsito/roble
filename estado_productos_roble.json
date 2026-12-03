@@ -248,6 +248,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/chopard-pour-homme-edt-75-ml-regular.html",
       "en_stock": true
     },
+    "tst-prada-candy-night-edp-80-ml": {
+      "nombre": "TST PRADA CANDY NIGHT EDP 80 ML",
+      "precio": "62,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-prada-candy-night-edp-80-ml.html",
+      "en_stock": true
+    },
     "tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml": {
       "nombre": "TST ANGEL SCHLESSER CITRUS POMELO EAU FRAICHE EDT 100 ML",
       "precio": "18,00 €",
@@ -2646,6 +2652,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-azzaro-azzaro-wanted-by-night-edp-100-ml": {
+      "nombre": "TST AZZARO AZZARO WANTED BY NIGHT EDP 100 ML",
+      "precio": "49,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-azzaro-wanted-by-night-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-hugo-boss-boss-bottled-men-infinite-edp-100-ml": {
       "nombre": "TST HUGO BOSS BOSS BOTTLED MEN INFINITE EDP 100 ML",
       "precio": "43,00 €",
@@ -3074,6 +3086,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-jpg-la-favorite-edp-100-ml": {
+      "nombre": "TST JPG LA FAVORITE EDP 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-jpg-la-favorite-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-elizabeth-arden-white-tea-eau-faiche-edt-100-ml": {
       "nombre": "TST ELIZABETH ARDEN WHITE TEA EAU FAICHE EDT 100 ML",
       "precio": "15,00 €",
