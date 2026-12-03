@@ -5342,6 +5342,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tiziana-terenzi-laudano-nero-extrait-de-parfum-100-ml.html",
       "en_stock": true
     },
+    "tst-montale-arabians-tonka-edp-100-ml": {
+      "nombre": "TST MONTALE ARABIANS TONKA EDP 100 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-arabians-tonka-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-montale-paris-intense-cafe-edp-100-ml": {
       "nombre": "TST MONTALE PARIS INTENSE CAFE EDP 100 ML",
       "precio": "75,00 €",
@@ -6378,12 +6384,6 @@
       "nombre": "TST TOUS TOUS EDP 90 ML",
       "precio": "34,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tous-tous-edp-90-ml-tst.html",
-      "en_stock": true
-    },
-    "tst-versace-bright-crystal-edt-90-ml-tst": {
-      "nombre": "TST VERSACE BRIGHT CRYSTAL EDT 90 ML",
-      "precio": "44,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-bright-crystal-edt-90-ml-tst.html",
       "en_stock": true
     }
   }
