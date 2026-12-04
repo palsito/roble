@@ -480,6 +480,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-michael-kors-pour-homme-edp-200-ml-tester-profesional": {
+      "nombre": "TST MICHAEL KORS POUR HOMME EDP 200 ML TESTER PROFESIONAL",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-michael-kors-pour-homme-edp-200-ml-tester-profesional.html",
+      "en_stock": true
+    },
     "tst-christian-dior-dune-homme-edt-100-ml-nueva-presentacion": {
       "nombre": "TST CHRISTIAN DIOR DUNE HOMME  EDT 100 ML NUEVA PRESENTACION",
       "precio": "79,00 €",
@@ -3110,6 +3116,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-michael-kors-pour-femme-edp-200-ml-tester-profesional": {
+      "nombre": "TST MICHAEL KORS POUR FEMME EDP 200 ML TESTER PROFESIONAL",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-michael-kors-pour-femme-edp-200-ml-tester-profesional.html",
+      "en_stock": true
+    },
     "tst-christian-dior-diorissimo-edt-100-mls": {
       "nombre": "TST CHRISTIAN DIOR DIORISSIMO EDT 100 ML",
       "precio": "79,00 €",
