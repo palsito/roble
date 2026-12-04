@@ -480,6 +480,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-christian-dior-dune-homme-edt-100-ml-nueva-presentacion": {
+      "nombre": "TST CHRISTIAN DIOR DUNE HOMME  EDT 100 ML NUEVA PRESENTACION",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-christian-dior-dune-homme-edt-100-ml-nueva-presentacion.html",
+      "en_stock": true
+    },
     "tst-christian-dior-sauvage-extrait-parfum-concentree-50-ml": {
       "nombre": "TST CHRISTIAN DIOR SAUVAGE EXTRAIT PARFUM CONCENTREE 50 ML",
       "precio": "99,00 €",
@@ -2658,6 +2664,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-k-by-dolce-gabbana-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-issey-miyake-fusion-d-iseey-edt-100-ml": {
+      "nombre": "TST ISSEY MIYAKE FUSION D'ISEEY EDT 100 ML",
+      "precio": "36,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-issey-miyake-fusion-d-iseey-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-chanel-bleu-parfum-100-ml": {
       "nombre": "TST CHANEL BLEU PARFUM 100 ML",
       "precio": "105,00 €",
@@ -3098,6 +3110,24 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-christian-dior-diorissimo-edt-100-mls": {
+      "nombre": "TST CHRISTIAN DIOR DIORISSIMO EDT 100 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-diorissimo-edt-100-mls.html",
+      "en_stock": true
+    },
+    "tst-christian-dior-dune-edt-100-mls": {
+      "nombre": "TST CHRISTIAN DIOR DUNE  EDT 100 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-dune-edt-100-mls.html",
+      "en_stock": true
+    },
+    "tst-christian-dior-dolce-vita-edt-100-ml": {
+      "nombre": "TST CHRISTIAN DIOR DOLCE VITA EDT 100 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-dolce-vita-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-christian-dior-addict-edp-50-ml": {
       "nombre": "TST CHRISTIAN DIOR ADDICT EDP 50 ML",
       "precio": "64,00 €",
@@ -3400,7 +3430,7 @@
     },
     "tst-christian-dior-miss-dior-blooming-bouquet-edt-150-ml": {
       "nombre": "TST CHRISTIAN DIOR MISS DIOR BLOOMING BOUQUET EDT 150 ML",
-      "precio": "95,00 €",
+      "precio": "110,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-miss-dior-blooming-bouquet-edt-150-ml.html",
       "en_stock": true
     },
@@ -6282,12 +6312,6 @@
       "nombre": "TST CACHAREL  ANAIS ANAIS L'ORIGINAL EDT 100 ML",
       "precio": "30,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-cacharel-anais-anais-l-original-edt-100-ml.html",
-      "en_stock": true
-    },
-    "tst-christian-dior-dune-edt-100-ml": {
-      "nombre": "TST CHRISTIAN DIOR DUNE  EDT 100 ML",
-      "precio": "78,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-dune-edt-100-ml.html",
       "en_stock": true
     },
     "tst-tommy-hilgifiger-tommy-girl-10-edt-100-ml": {
