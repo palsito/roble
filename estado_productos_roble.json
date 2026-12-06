@@ -1998,6 +1998,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-light-blue-pour-homme-summer-vibes-edt-125-ml.html",
       "en_stock": true
     },
+    "tst-giorgio-armani-acqua-di-gio-profondo-parfum-100-ml": {
+      "nombre": "TST GIORGIO ARMANI ACQUA DI GIO PROFONDO PARFUM 100 ML",
+      "precio": "65,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-acqua-di-gio-profondo-parfum-100-ml.html",
+      "en_stock": true
+    },
     "tst-4711-acqua-colonia-intense-pure-breeze-of-himalaya-edc-170-ml": {
       "nombre": "TST 4711 ACQUA COLONIA INTENSE PURE BREEZE OF HIMALAYA EDC 170 ML",
       "precio": "19,00 €",
@@ -2008,12 +2014,6 @@
       "nombre": "TST 4711 ACQUA COLONIA INTENSE LAGOONS OF LAOS EDC 170 ML",
       "precio": "19,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-4711-acqua-colonia-intense-lagoons-of-laos-edc-170-ml.html",
-      "en_stock": true
-    },
-    "tst-giorgio-armani-acqua-di-gio-profondo-edp-100-ml": {
-      "nombre": "TST GIORGIO ARMANI ACQUA DI GIO PROFONDO EDP 100 ML",
-      "precio": "62,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-acqua-di-gio-profondo-edp-100-ml.html",
       "en_stock": true
     },
     "tst-christian-dior-homme-cologne-edt-125-ml": {
@@ -2416,6 +2416,12 @@
       "nombre": "TST DANIEL JOSIER JOSUNE EDP 100 ML",
       "precio": "68,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-daniel-josier-josune-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-el-ganso-limoncello-season-edt-125-ml": {
+      "nombre": "TST EL GANSO LIMONCELLO SEASON EDT 125 ML",
+      "precio": "21,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-el-ganso-limoncello-season-edt-125-ml.html",
       "en_stock": true
     },
     "tst-hermes-h24-edt-100-ml": {
