@@ -750,6 +750,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-wanted-tonic-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-azzaro-azzaro-the-most-wanted-edt-intense-100-ml": {
+      "nombre": "TST AZZARO AZZARO THE MOST WANTED EDT INTENSE 100 ML",
+      "precio": "42,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-azzaro-the-most-wanted-edt-intense-100-ml.html",
+      "en_stock": true
+    },
     "tst-fugazzi-parfum-1-exdp-100-ml": {
       "nombre": "TST FUGAZZI PARFUM 1 ExDP 100 ML",
       "precio": "119,00 €",
@@ -1314,12 +1320,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-tom-ford-oud-wood-edp-50-ml.html",
       "en_stock": true
     },
-    "tst-acqua-di-parma-oud-edp-180-ml": {
-      "nombre": "TST ACQUA DI PARMA OUD EDP 180 ML",
-      "precio": "159,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-oud-edp-180-ml.html",
-      "en_stock": true
-    },
     "tst-acqua-di-parma-blu-mediterraneo-mirto-di-panarea-la-riserva-edp-180-ml": {
       "nombre": "TST ACQUA DI PARMA BLU MEDITERRANEO MIRTO DI PANAREA LA...",
       "precio": "139,00 €",
@@ -1686,6 +1686,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-blu-mediterraneo-mandorlo-di-sicilia-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-acqua-di-parma-luce-di-rosa-edp-100-ml": {
+      "nombre": "TST ACQUA DI PARMA LUCE DI ROSA EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-luce-di-rosa-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-acqua-di-parma-oud-zagara-edp-100-ml": {
       "nombre": "TST ACQUA DI PARMA OUD & ZAGARA EDP 100 ML",
       "precio": "85,00 €",
@@ -1744,6 +1750,12 @@
       "nombre": "TST XERJOFF ERBA PURA EDP 100 ML",
       "precio": "179,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-xerjoff-erba-pura-edp-100-mls.html",
+      "en_stock": true
+    },
+    "tst-prada-paradoxe-edp-90-ml": {
+      "nombre": "TST PRADA PARADOXE EDP 90 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-prada-paradoxe-edp-90-ml.html",
       "en_stock": true
     },
     "joterc-cherry-on-top-edp-100-ml-regular": {
@@ -2310,6 +2322,18 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-daniel-josier-josune-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-loewe-esencia-pour-homme-edp-100-ml-nuevo-formato": {
+      "nombre": "TST LOEWE ESENCIA POUR HOMME EDP 100 ML NUEVO FORMATO",
+      "precio": "82,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-loewe-esencia-pour-homme-edp-100-ml-nuevo-formato.html",
+      "en_stock": true
+    },
+    "tst-carolina-herrera-bad-boy-le-parfum-edp-100-ml": {
+      "nombre": "TST CAROLINA HERRERA BAD BOY LE PARFUM EDP 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-carolina-herrera-bad-boy-le-parfum-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-el-ganso-limoncello-season-edt-125-ml": {
       "nombre": "TST EL GANSO LIMONCELLO SEASON EDT 125 ML",
       "precio": "21,00 €",
@@ -2326,6 +2350,12 @@
       "nombre": "TST NISHANE KARAGOZ EXTRAIT DE PARFUM 50 ML",
       "precio": "119,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-nishane-karagoz-extrait-de-parfum-50-ml.html",
+      "en_stock": true
+    },
+    "tst-azzaro-azzaro-the-most-wanted-edp-intense-100-ml": {
+      "nombre": "TST AZZARO AZZARO THE MOST WANTED EDP INTENSE 100 ML",
+      "precio": "47,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-azzaro-the-most-wanted-edp-intense-100-ml.html",
       "en_stock": true
     },
     "tst-tiziana-terenzi-laudano-nero-extrait-de-parfum-100-ml": {
@@ -2942,6 +2972,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-dolce-gabbana-light-blue-edt-100-ml-nueva-presentacion": {
+      "nombre": "TST DOLCE & GABBANA LIGHT BLUE EDT 100 ML NUEVA PRESENTACION",
+      "precio": "55,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-dolce-gabbana-light-blue-edt-100-ml-nueva-presentacion.html",
+      "en_stock": true
+    },
     "tst-prada-infusion-d-iris-edt-200-ml": {
       "nombre": "TST PRADA INFUSION D'IRIS EDT 200 ML",
       "precio": "89,00 €",
@@ -4614,6 +4650,12 @@
       "nombre": "TST BVLGARI OMNIA CRYSTALLINE EDP 100 ML",
       "precio": "89,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-bvlgari-omnia-crystalline-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-prada-paradoxe-edp-90-ml": {
+      "nombre": "TST PRADA PARADOXE EDP 90 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-prada-paradoxe-edp-90-ml.html",
       "en_stock": true
     },
     "tst-givenchy-l-interdit-absolu-edp-intense-80-ml": {
