@@ -1686,12 +1686,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-blu-mediterraneo-mandorlo-di-sicilia-edt-100-ml.html",
       "en_stock": true
     },
-    "tst-acqua-di-parma-luce-di-rosa-edp-100-ml": {
-      "nombre": "TST ACQUA DI PARMA LUCE DI ROSA EDP 100 ML",
-      "precio": "84,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-luce-di-rosa-edp-100-ml.html",
-      "en_stock": true
-    },
     "tst-acqua-di-parma-oud-zagara-edp-100-ml": {
       "nombre": "TST ACQUA DI PARMA OUD & ZAGARA EDP 100 ML",
       "precio": "85,00 €",
@@ -2948,6 +2942,18 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-prada-infusion-d-iris-edt-200-ml": {
+      "nombre": "TST PRADA INFUSION D'IRIS EDT 200 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-prada-infusion-d-iris-edt-200-ml.html",
+      "en_stock": true
+    },
+    "tst-sensai-the-silk-edp-50-ml": {
+      "nombre": "TST SENSAI THE SILK EDP 50 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-sensai-the-silk-edp-50-ml.html",
+      "en_stock": true
+    },
     "tst-my-way-edp-90ml-tst-liquido-transparente-mismo-olor": {
       "nombre": "TST MY WAY EDP 90ML TST LIQUIDO TRANSPARENTE, MISMO OLOR",
       "precio": "49,00 €",
@@ -3980,12 +3986,6 @@
       "url": "https://elrobleperfumado.com/home/tst-giorgio-armani-my-way-parfum-50-ml.html",
       "en_stock": true
     },
-    "tst-acqua-di-parma-oud-edp-180-ml": {
-      "nombre": "TST ACQUA DI PARMA OUD EDP 180 ML",
-      "precio": "159,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-oud-edp-180-ml.html",
-      "en_stock": true
-    },
     "tst-acqua-di-parma-blu-mediterraneo-mirto-di-panarea-la-riserva-edp-180-ml": {
       "nombre": "TST ACQUA DI PARMA BLU MEDITERRANEO MIRTO DI PANAREA LA...",
       "precio": "139,00 €",
@@ -4722,6 +4722,12 @@
       "nombre": "TST LANCOME IDOLE L'EAU DE PARFUM 50 ML",
       "precio": "45,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-lancome-idole-l-eau-de-parfum-50-ml.html",
+      "en_stock": true
+    },
+    "tst-chanel-cristalle-eau-verte-edp-100-ml": {
+      "nombre": "TST CHANEL CRISTALLE EAU VERTE EDP  100 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-cristalle-eau-verte-edp-100-ml.html",
       "en_stock": true
     },
     "tst-dolce-gabbana-the-one-for-woman-edp-50-ml": {
@@ -5934,6 +5940,12 @@
       "nombre": "TST ELIE SAAB LE PARFUM INTENSE EDP 90 ML",
       "precio": "46,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-elie-saab-le-parfum-intense-edp-90-ml.html",
+      "en_stock": true
+    },
+    "tst-elizabeth-arden-white-tea-edt-100-ml-": {
+      "nombre": "TST ELIZABETH ARDEN WHITE TEA EDT 100 ML",
+      "precio": "16,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-elizabeth-arden-white-tea-edt-100-ml-.html",
       "en_stock": true
     },
     "tst-rochas-mademoiselle-edp-90-ml": {
