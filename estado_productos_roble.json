@@ -726,12 +726,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-homme-parfum-125-ml-regular.html",
       "en_stock": true
     },
-    "christian-dior-fahrenheit-parfum-75-ml-regular": {
-      "nombre": "CHRISTIAN DIOR FAHRENHEIT PARFUM 75 ML REGULAR",
-      "precio": "89,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-fahrenheit-parfum-75-ml-regular.html",
-      "en_stock": true
-    },
     "tst-caron-pour-un-homme-parfum-75-ml": {
       "nombre": "TST CARON POUR UN HOMME PARFUM 75 ML",
       "precio": "59,00 €",
@@ -1108,6 +1102,12 @@
       "nombre": "TST KENZO HOMME INDIGO EDP 110 ML",
       "precio": "39,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-kenzo-homme-indigo-edp-110-ml.html",
+      "en_stock": true
+    },
+    "tst-ralph-lauren-polo-blue-edt-125-mls": {
+      "nombre": "TST RALPH LAUREN POLO BLUE  EDT 125 ML",
+      "precio": "48,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-ralph-lauren-polo-blue-edt-125-mls.html",
       "en_stock": true
     },
     "tst-borntostandout-mud-edp-50-ml": {
