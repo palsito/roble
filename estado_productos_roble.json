@@ -462,6 +462,30 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-montblanc-legend-elixir-parfum-100-ml": {
+      "nombre": "TST MONTBLANC LEGEND ELIXIR PARFUM 100 ML",
+      "precio": "42,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-montblanc-legend-elixir-parfum-100-ml.html",
+      "en_stock": true
+    },
+    "tst-jpg-le-beau-paradise-garden-edp-75-ml": {
+      "nombre": "TST JPG LE BEAU PARADISE GARDEN EDP 75 ML",
+      "precio": "42,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-jpg-le-beau-paradise-garden-edp-75-ml.html",
+      "en_stock": true
+    },
+    "tst-paco-rabanne-invictus-aqua-edt-100-ml": {
+      "nombre": "TST PACO RABANNE INVICTUS AQUA EDT 100 ML",
+      "precio": "53,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-invictus-aqua-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-issey-miyake-le-sel-d-issey-parfum-100-ml": {
+      "nombre": "TST ISSEY MIYAKE LE SEL D'ISSEY PARFUM 100 ML",
+      "precio": "49,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-issey-miyake-le-sel-d-issey-parfum-100-ml.html",
+      "en_stock": true
+    },
     "tst-michael-kors-pour-homme-edp-200-ml-tester-profesional": {
       "nombre": "TST MICHAEL KORS POUR HOMME EDP 200 ML TESTER PROFESIONAL",
       "precio": "69,00 €",
@@ -1122,6 +1146,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-the-one-for-men-parfum-100-ml.html",
       "en_stock": true
     },
+    "tst-giorgio-armani-armani-code-edp-75-ml": {
+      "nombre": "TST GIORGIO ARMANI ARMANI CODE EDP 75 ML",
+      "precio": "54,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-armani-code-edp-75-ml.html",
+      "en_stock": true
+    },
     "tst-francesca-bianchi-encounters-extrait-de-parfum-100-ml": {
       "nombre": "TST FRANCESCA BIANCHI ENCOUNTERS EXTRAIT DE PARFUM 100 ML",
       "precio": "119,00 €",
@@ -1192,6 +1222,12 @@
       "nombre": "TST RALPH LAUREN POLO BLUE PARFUM 125 ML",
       "precio": "54,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-ralph-lauren-polo-blue-parfum-125-ml.html",
+      "en_stock": true
+    },
+    "tst-valentino-uomo-born-in-roma-purple-melancholia-edt-100-ml": {
+      "nombre": "TST VALENTINO UOMO BORN IN ROMA PURPLE MELANCHOLIA EDT 100 ML",
+      "precio": "62,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-valentino-uomo-born-in-roma-purple-melancholia-edt-100-ml.html",
       "en_stock": true
     },
     "pantheon-roma-notte-d-amore-exdp-50-ml-regular": {
@@ -1810,6 +1846,12 @@
       "nombre": "TST RAMON MONEGAL UMBRA EDP 100 ML",
       "precio": "99,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-ramon-monegal-umbra-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-versace-eros-homme-parfum-100-ml": {
+      "nombre": "TST VERSACE EROS HOMME PARFUM 100 ML",
+      "precio": "57,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-eros-homme-parfum-100-ml.html",
       "en_stock": true
     },
     "tst-moschino-toy-boy-pearl-edp-100-ml": {
@@ -2718,6 +2760,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-calvin-klein-eternity-for-men-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-christian-dior-sauvage-edp-100-ml": {
+      "nombre": "TST CHRISTIAN DIOR SAUVAGE EDP 100 ML",
+      "precio": "86,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-christian-dior-sauvage-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-acqua-di-parma-colonia-pura-edc-100-ml": {
       "nombre": "TST ACQUA DI PARMA COLONIA PURA EDC 100 ML",
       "precio": "56,00 €",
@@ -2830,6 +2878,12 @@
       "nombre": "TST CALVIN KLEIN CK BE EDT 100ml",
       "precio": "18,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-calvin-klein-ck-be-edt-100ml.html",
+      "en_stock": true
+    },
+    "tst-chanel-allure-homme-sport-eau-extreme-edp-100-ml": {
+      "nombre": "TST CHANEL ALLURE HOMME SPORT EAU EXTREME EDP 100 ML",
+      "precio": "94,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-chanel-allure-homme-sport-eau-extreme-edp-100-ml.html",
       "en_stock": true
     },
     "tst-chanel-antaeus-edt-100-mls": {
@@ -4982,6 +5036,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-zadig-voltaire-this-is-really-her-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-carolina-herrera-good-girl-blush-elixir-80-ml": {
+      "nombre": "TST CAROLINA HERRERA GOOD GIRL BLUSH ELIXIR 80 ML",
+      "precio": "72,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carolina-herrera-good-girl-blush-elixir-80-ml.html",
+      "en_stock": true
+    },
     "tst-issey-miyake-l-eau-d-issey-solar-violet-edt-intense-100-ml": {
       "nombre": "TST ISSEY MIYAKE L'EAU D'ISSEY SOLAR VIOLET EDT INTENSE  100 ML",
       "precio": "37,00 €",
@@ -5762,6 +5822,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-issey-miyake-l-eau-d-issey-rose-rose-edp-intense-90-ml.html",
       "en_stock": true
     },
+    "tst-chanel-19-edp-100-ml": {
+      "nombre": "TST CHANEL 19 EDP 100 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-19-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-dkny-woman-edp-100-ml": {
       "nombre": "TST DKNY WOMAN EDP 100 ML",
       "precio": "36,00 €",
@@ -6234,6 +6300,12 @@
       "nombre": "TST CACHAREL  ANAIS ANAIS L'ORIGINAL EDT 100 ML",
       "precio": "30,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-cacharel-anais-anais-l-original-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-carolina-herrera-good-girl-zapato-edp-80-ml": {
+      "nombre": "TST CAROLINA HERRERA GOOD GIRL ZAPATO EDP 80 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carolina-herrera-good-girl-zapato-edp-80-ml.html",
       "en_stock": true
     },
     "tst-tommy-hilgifiger-tommy-girl-10-edt-100-ml": {
