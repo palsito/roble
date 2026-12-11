@@ -480,12 +480,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-invictus-aqua-edt-100-ml.html",
       "en_stock": true
     },
-    "tst-issey-miyake-le-sel-d-issey-parfum-100-ml": {
-      "nombre": "TST ISSEY MIYAKE LE SEL D'ISSEY PARFUM 100 ML",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-issey-miyake-le-sel-d-issey-parfum-100-ml.html",
-      "en_stock": true
-    },
     "tst-michael-kors-pour-homme-edp-200-ml-tester-profesional": {
       "nombre": "TST MICHAEL KORS POUR HOMME EDP 200 ML TESTER PROFESIONAL",
       "precio": "69,00 €",
@@ -532,6 +526,12 @@
       "nombre": "MANCERA JARDIN EXCLUSIF EDP 60 ML REGULAR",
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-jardin-exclusif-edp-60-ml-regular.html",
+      "en_stock": true
+    },
+    "mancera-sicily-edp-60-ml-regular": {
+      "nombre": "MANCERA SICILY EDP 60 ML REGULAR",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-sicily-edp-60-ml-regular.html",
       "en_stock": true
     },
     "tst-montblanc-legend-edp-100-ml": {
