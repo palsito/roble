@@ -462,6 +462,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "christian-dior-sauvage-parfum-200-ml-regular": {
+      "nombre": "CHRISTIAN DIOR SAUVAGE PARFUM 200 ML REGULAR",
+      "precio": "169,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-sauvage-parfum-200-ml-regular.html",
+      "en_stock": true
+    },
     "chanel-bleu-edp-100-ml-regular": {
       "nombre": "CHANEL BLEU EDP 100 ML REGULAR",
       "precio": "99,00 €",
@@ -2864,6 +2870,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "christian-dior-j-adore-edp-150-ml-regular": {
+      "nombre": "CHRISTIAN DIOR J'ADORE EDP 150 ML REGULAR",
+      "precio": "139,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/christian-dior-j-adore-edp-150-ml-regular.html",
+      "en_stock": true
+    },
     "tst-dolce-gabbana-light-blue-edt-100-ml-nueva-presentacion": {
       "nombre": "TST DOLCE & GABBANA LIGHT BLUE EDT 100 ML NUEVA PRESENTACION",
       "precio": "55,00 €",
