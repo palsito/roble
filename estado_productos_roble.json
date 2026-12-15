@@ -1,5 +1,23 @@
 {
   "https://elrobleperfumado.com/perfumes-nicho": {
+    "tst-parfums-de-marly-delina-exclusif-parfum-75-ml": {
+      "nombre": "TST PARFUMS DE MARLY DELINA EXCLUSIF PARFUM 75 ML",
+      "precio": "219,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-parfums-de-marly-delina-exclusif-parfum-75-ml.html",
+      "en_stock": true
+    },
+    "tst-parfums-de-marly-delina-edp-75-mls": {
+      "nombre": "TST PARFUMS DE MARLY DELINA EDP 75 ML",
+      "precio": "199,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-parfums-de-marly-delina-edp-75-mls.html",
+      "en_stock": true
+    },
+    "tst-acqua-di-genova-edt-100-ml": {
+      "nombre": "TST ACQUA DI GENOVA EDT 100 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-genova-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-creed-royal-oud-edp-100-ml": {
       "nombre": "TST CREED ROYAL OUD EDP 100 ML",
       "precio": "179,00 €",
@@ -52,24 +70,6 @@
       "nombre": "MANCERA JARDIN EXCLUSIF EDP 60 ML REGULAR",
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-jardin-exclusif-edp-60-ml-regular.html",
-      "en_stock": true
-    },
-    "mancera-sicily-edp-60-ml-regular": {
-      "nombre": "MANCERA SICILY EDP 60 ML REGULAR",
-      "precio": "59,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-sicily-edp-60-ml-regular.html",
-      "en_stock": true
-    },
-    "tst-unique-e-luxury-chocolate-makes-me-happy-exdp-100-ml": {
-      "nombre": "TST UNIQUE'E LUXURY CHOCOLATE MAKES ME HAPPY ExDP 100 ML",
-      "precio": "149,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-unique-e-luxury-chocolate-makes-me-happy-exdp-100-ml.html",
-      "en_stock": true
-    },
-    "francesca-bianchi-voluptous-oud-extrait-de-parfum-30-ml-regular": {
-      "nombre": "FRANCESCA BIANCHI VOLUPTOUS OUD EXTRAIT DE PARFUM 30 ML REGULAR",
-      "precio": "79,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/francesca-bianchi-voluptous-oud-extrait-de-parfum-30-ml-regular.html",
       "en_stock": true
     }
   },
@@ -462,6 +462,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-acqua-di-genova-edt-100-ml": {
+      "nombre": "TST ACQUA DI GENOVA EDT 100 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-genova-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-creed-royal-oud-edp-100-ml": {
       "nombre": "TST CREED ROYAL OUD EDP 100 ML",
       "precio": "179,00 €",
@@ -652,6 +658,12 @@
       "nombre": "TST DOLCE & GABBANA K BY DOLCE & GABBANA PARFUM 50 ML",
       "precio": "39,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-k-by-dolce-gabbana-parfum-50-ml.html",
+      "en_stock": true
+    },
+    "tst-parfums-de-marly-layton-edp-125-ml": {
+      "nombre": "TST PARFUMS DE MARLY LAYTON EDP 125 ML",
+      "precio": "189,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-parfums-de-marly-layton-edp-125-ml.html",
       "en_stock": true
     },
     "tst-houbigant-patchouli-sauvage-edp-100-ml": {
@@ -2364,6 +2376,18 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-rosendo-mateu-1-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-perris-montecarlo-arancia-di-sicilia-edp-100-ml": {
+      "nombre": "TST PERRIS MONTECARLO ARANCIA DI SICILIA EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-perris-montecarlo-arancia-di-sicilia-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-perris-montecarlo-oud-imperial-edp-100-ml": {
+      "nombre": "TST PERRIS MONTECARLO OUD IMPERIAL EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-perris-montecarlo-oud-imperial-edp-100-ml.html",
+      "en_stock": true
+    },
     "daniel-josier-vetiver-edp-100-ml-regular": {
       "nombre": "DANIEL JOSIER VETIVER EDP 100 ML REGULAR",
       "precio": "78,00 €",
@@ -2404,6 +2428,12 @@
       "nombre": "TST DANIEL JOSIER AMBRE TABAC EDP 100 ML",
       "precio": "68,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-daniel-josier-ambre-tabac-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-perris-montecarlo-cedro-di-diamante-edp-100-ml": {
+      "nombre": "TST PERRIS MONTECARLO CEDRO DI DIAMANTE EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-perris-montecarlo-cedro-di-diamante-edp-100-ml.html",
       "en_stock": true
     },
     "tst-loewe-esencia-pour-homme-edt-100-ml-nuevo-formato": {
@@ -2903,9 +2933,33 @@
       "precio": "43,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-versace-pour-homme-edt-100-ml-tst.html",
       "en_stock": true
+    },
+    "tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst": {
+      "nombre": "TST ZADIG & VOLTAIRE ZADIG & VOLTAIRE THIS IS HIM EDT 100 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst.html",
+      "en_stock": true
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-houbigant-quelques-fleurs-l-original-edp-100-ml": {
+      "nombre": "TST HOUBIGANT QUELQUES FLEURS L'ORIGINAL EDP 100 ML",
+      "precio": "99,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-houbigant-quelques-fleurs-l-original-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-parfums-de-marly-delina-exclusif-parfum-75-ml": {
+      "nombre": "TST PARFUMS DE MARLY DELINA EXCLUSIF PARFUM 75 ML",
+      "precio": "219,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-parfums-de-marly-delina-exclusif-parfum-75-ml.html",
+      "en_stock": true
+    },
+    "tst-parfums-de-marly-delina-edp-75-mls": {
+      "nombre": "TST PARFUMS DE MARLY DELINA EDP 75 ML",
+      "precio": "199,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-parfums-de-marly-delina-edp-75-mls.html",
+      "en_stock": true
+    },
     "tst-acqua-di-genova-edt-100-ml": {
       "nombre": "TST ACQUA DI GENOVA EDT 100 ML",
       "precio": "44,00 €",
@@ -4472,6 +4526,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-xerjoff-erba-gold-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-matiere-premiere-neroli-oranger-edp-100-ml": {
+      "nombre": "TST MATIERE PREMIERE NEROLI ORANGER EDP 100 ML",
+      "precio": "139,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-matiere-premiere-neroli-oranger-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-matiere-premiere-bois-d-ebene-edp-100-ml": {
       "nombre": "TST MATIERE PREMIERE BOIS D'EBÈNE EDP 100 ML",
       "precio": "129,00 €",
@@ -5336,6 +5396,18 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-marc-jacobs-daisy-eau-so-intense-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-perris-montecarlo-arancia-di-sicilia-edp-100-ml": {
+      "nombre": "TST PERRIS MONTECARLO ARANCIA DI SICILIA EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-perris-montecarlo-arancia-di-sicilia-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-perris-montecarlo-oud-imperial-edp-100-ml": {
+      "nombre": "TST PERRIS MONTECARLO OUD IMPERIAL EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-perris-montecarlo-oud-imperial-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-loewe-aire-loewe-sutileza-edt-100-ml-nuevo-formato": {
       "nombre": "TST LOEWE AIRE LOEWE SUTILEZA EDT 100 ML NUEVO FORMATO",
       "precio": "69,00 €",
@@ -5378,6 +5450,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-daniel-josier-ambre-tabac-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-perris-montecarlo-cedro-di-diamante-edp-100-ml": {
+      "nombre": "TST PERRIS MONTECARLO CEDRO DI DIAMANTE EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-perris-montecarlo-cedro-di-diamante-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-loewe-aire-edt-100-ml": {
       "nombre": "TST LOEWE AIRE EDT 100 ML",
       "precio": "59,00 €",
@@ -5418,6 +5496,12 @@
       "nombre": "TST GUERLAIN AQUA ALLEGORIA ROSA ROSSA EDT  125 ML",
       "precio": "54,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-aqua-allegoria-rosa-rossa-edt-125-ml.html",
+      "en_stock": true
+    },
+    "tst-mancera-jardin-exclusif-edp-120-ml": {
+      "nombre": "TST MANCERA JARDIN EXCLUSIF EDP 120 ML",
+      "precio": "83,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-jardin-exclusif-edp-120-ml.html",
       "en_stock": true
     },
     "tst-kenzo-jungle-l-elephant-edp-100-ml": {
