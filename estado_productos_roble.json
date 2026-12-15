@@ -1,5 +1,11 @@
 {
   "https://elrobleperfumado.com/perfumes-nicho": {
+    "tst-montale-herbal-aquatica-edp-100-ml": {
+      "nombre": "TST MONTALE HERBAL AQUATICA EDP 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-herbal-aquatica-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-montale-arabians-musk-edp-100-ml": {
       "nombre": "TST MONTALE ARABIANS MUSK EDP 100 ML",
       "precio": "69,00 €",
@@ -65,15 +71,15 @@
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-vetiver-sensuel-edp-60-ml-regular.html",
       "en_stock": true
-    },
-    "mancera-wild-fruits-edp-60-ml-regular": {
-      "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
-      "en_stock": true
     }
   },
   "https://elrobleperfumado.com/perfumes-descatalogados": {
+    "tst-montale-herbal-aquatica-edp-100-ml": {
+      "nombre": "TST MONTALE HERBAL AQUATICA EDP 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-herbal-aquatica-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-moschino-forever-sailing-edt-100-ml": {
       "nombre": "TST MOSCHINO FOREVER SAILING EDT 100 ML",
       "precio": "33,00 €",
