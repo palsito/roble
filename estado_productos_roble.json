@@ -462,6 +462,36 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "christian-dior-homme-cologne-edt-125-ml-regular": {
+      "nombre": "CHRISTIAN DIOR HOMME COLOGNE EDT 125 ML REGULAR",
+      "precio": "94,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-homme-cologne-edt-125-ml-regular.html",
+      "en_stock": true
+    },
+    "christian-dior-homme-sport-edt-125-ml-regular": {
+      "nombre": "CHRISTIAN DIOR HOMME SPORT EDT 125 ML REGULAR",
+      "precio": "94,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-homme-sport-edt-125-ml-regular.html",
+      "en_stock": true
+    },
+    "christian-dior-eau-sauvage-extreme-edt-intense-100-ml-regular": {
+      "nombre": "CHRISTIAN DIOR EAU SAUVAGE EXTREME  EDT INTENSE 100 ML REGULAR",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-eau-sauvage-extreme-edt-intense-100-ml-regular.html",
+      "en_stock": true
+    },
+    "christian-dior-sauvage-elixir-parfum-concentree-150-ml-regular": {
+      "nombre": "CHRISTIAN DIOR SAUVAGE ELIXIR PARFUM CONCENTREE 150 ML REGULAR",
+      "precio": "219,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-sauvage-elixir-parfum-concentree-150-ml-regular.html",
+      "en_stock": true
+    },
+    "christian-dior-sauvage-extrait-parfum-concentree-50-ml-regular": {
+      "nombre": "CHRISTIAN DIOR SAUVAGE EXTRAIT PARFUM CONCENTREE 50 ML REGULAR",
+      "precio": "119,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/christian-dior-sauvage-extrait-parfum-concentree-50-ml-regular.html",
+      "en_stock": true
+    },
     "christian-dior-sauvage-parfum-200-ml-regular": {
       "nombre": "CHRISTIAN DIOR SAUVAGE PARFUM 200 ML REGULAR",
       "precio": "169,00 €",
@@ -2870,6 +2900,24 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-guerlain-l-heure-bleue-edp-100-ml": {
+      "nombre": "TST GUERLAIN L'HEURE BLEUE EDP 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-l-heure-bleue-edp-100-ml.html",
+      "en_stock": true
+    },
+    "christian-dior-addict-edp-100-ml-regular": {
+      "nombre": "CHRISTIAN DIOR ADDICT EDP 100 ML REGULAR",
+      "precio": "119,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/christian-dior-addict-edp-100-ml-regular.html",
+      "en_stock": true
+    },
+    "christian-dior-miss-dior-edp-50-ml-regular": {
+      "nombre": "CHRISTIAN DIOR MISS DIOR EDP 50 ML REGULAR",
+      "precio": "74,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/christian-dior-miss-dior-edp-50-ml-regular.html",
+      "en_stock": true
+    },
     "christian-dior-j-adore-edp-150-ml-regular": {
       "nombre": "CHRISTIAN DIOR J'ADORE EDP 150 ML REGULAR",
       "precio": "139,00 €",
