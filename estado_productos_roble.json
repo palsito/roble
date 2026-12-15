@@ -56,7 +56,7 @@
     },
     "tst-creed-himalaya-edp-100-ml": {
       "nombre": "TST CREED HIMALAYA EDP 100 ML",
-      "precio": "169,00 €",
+      "precio": "159,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-creed-himalaya-edp-100-ml.html",
       "en_stock": true
     },
@@ -394,6 +394,12 @@
     }
   },
   "https://elrobleperfumado.com/ofertones": {
+    "tst-creed-himalaya-edp-100-ml": {
+      "nombre": "TST CREED HIMALAYA EDP 100 ML",
+      "precio": "159,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-creed-himalaya-edp-100-ml.html",
+      "en_stock": true
+    },
     "mancera-wild-fruits-edp-60-ml-regular": {
       "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
       "precio": "49,00 €",
@@ -459,12 +465,6 @@
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-premiere-note-java-wood-edp-100-ml.html",
       "en_stock": true
-    },
-    "tst-premiere-note-orange-calabria-edp-100-ml": {
-      "nombre": "TST PREMIERE NOTE ORANGE CALABRIA EDP 100 ML",
-      "precio": "59,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-premiere-note-orange-calabria-edp-100-ml.html",
-      "en_stock": true
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
@@ -506,7 +506,7 @@
     },
     "tst-creed-himalaya-edp-100-ml": {
       "nombre": "TST CREED HIMALAYA EDP 100 ML",
-      "precio": "169,00 €",
+      "precio": "159,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-creed-himalaya-edp-100-ml.html",
       "en_stock": true
     },
@@ -688,6 +688,12 @@
       "nombre": "TST DOLCE & GABBANA K BY DOLCE & GABBANA PARFUM 50 ML",
       "precio": "39,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-k-by-dolce-gabbana-parfum-50-ml.html",
+      "en_stock": true
+    },
+    "tst-montale-starry-nights-edp-100-ml": {
+      "nombre": "TST MONTALE STARRY NIGHTS EDP 100 ML",
+      "precio": "64,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-starry-nights-edp-100-ml.html",
       "en_stock": true
     },
     "tst-parfums-de-marly-layton-edp-125-ml": {
@@ -1438,6 +1444,12 @@
       "nombre": "TST BESO BEACH BESO DEL SOL EDP 100 ML",
       "precio": "74,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-beso-beach-beso-del-sol-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-initio-side-effect-edp-90-ml": {
+      "nombre": "TST INITIO SIDE EFFECT EDP 90 ML",
+      "precio": "159,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-initio-side-effect-edp-90-ml.html",
       "en_stock": true
     },
     "tst-versace-eros-homme-energy-edp-100-ml": {
@@ -3046,7 +3058,7 @@
     },
     "tst-creed-himalaya-edp-100-ml": {
       "nombre": "TST CREED HIMALAYA EDP 100 ML",
-      "precio": "169,00 €",
+      "precio": "159,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-creed-himalaya-edp-100-ml.html",
       "en_stock": true
     },
@@ -3240,6 +3252,12 @@
       "nombre": "TST ANGEL SCHLESSER TEA OF THE NIGHT EDT 100 ML",
       "precio": "15,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-tea-of-the-night-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-montale-starry-nights-edp-100-ml": {
+      "nombre": "TST MONTALE STARRY NIGHTS EDP 100 ML",
+      "precio": "64,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-starry-nights-edp-100-ml.html",
       "en_stock": true
     },
     "tst-houbigant-patchouli-sauvage-edp-100-ml": {
@@ -4152,6 +4170,12 @@
       "nombre": "TST BESO BEACH BESO DEL SOL EDP 100 ML",
       "precio": "74,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-beso-beach-beso-del-sol-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-initio-side-effect-edp-90-ml": {
+      "nombre": "TST INITIO SIDE EFFECT EDP 90 ML",
+      "precio": "159,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-initio-side-effect-edp-90-ml.html",
       "en_stock": true
     },
     "tst-angel-schlesser-femme-naturelle-rose-edt-100-ml": {
