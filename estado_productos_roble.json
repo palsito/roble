@@ -624,12 +624,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-montblanc-legend-edp-100-ml.html",
       "en_stock": true
     },
-    "tst-dolce-gabbana-light-blue-pour-homme-edp-100-ml": {
-      "nombre": "TST DOLCE & GABBANA LIGHT BLUE POUR HOMME EDP 100 ML",
-      "precio": "52,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-light-blue-pour-homme-edp-100-ml.html",
-      "en_stock": true
-    },
     "tst-unique-e-luxury-chocolate-makes-me-happy-exdp-100-ml": {
       "nombre": "TST UNIQUE'E LUXURY CHOCOLATE MAKES ME HAPPY ExDP 100 ML",
       "precio": "149,00 €",
@@ -1474,6 +1468,12 @@
       "nombre": "RAMON MONEGAL IMPOSSIBLE IRIS EDP 100 ML REGULAR",
       "precio": "110,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/ramon-monegal-impossible-iris-edp-100-ml-regular.html",
+      "en_stock": true
+    },
+    "tst-acqua-di-parma-colonia-il-profumo-edp-180-ml": {
+      "nombre": "TST ACQUA DI PARMA COLONIA IL PROFUMO EDP 180 ML",
+      "precio": "169,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-colonia-il-profumo-edp-180-ml.html",
       "en_stock": true
     },
     "tst-mandarina-duck-mandariners-for-him-edt-100-ml": {
@@ -2602,6 +2602,12 @@
       "nombre": "TST BVLGARI BLV POUR HOMME EDT 100 ML",
       "precio": "79,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-bvlgari-blv-pour-homme-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-paco-rabanne-pour-homme-edt-100-ml": {
+      "nombre": "TST PACO RABANNE POUR HOMME EDT 100 ML",
+      "precio": "30,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-pour-homme-edt-100-ml.html",
       "en_stock": true
     },
     "tst-guy-laroche-drakkar-noir-edt-100-ml": {
@@ -5846,6 +5852,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carolina-herrera-good-girl-legere-zapato-edp-80-ml.html",
       "en_stock": true
     },
+    "tst-ralph-lauren-ralph-edt-100-ml-": {
+      "nombre": "TST RALPH LAUREN RALPH EDT 100 ML",
+      "precio": "40,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-ralph-lauren-ralph-edt-100-ml-.html",
+      "en_stock": true
+    },
     "tst-hermes-eau-des-merveilles-bleue-edt-100-ml": {
       "nombre": "TST HERMES EAU DES MERVEILLES BLEUE EDT 100 ML",
       "precio": "58,00 €",
@@ -6198,6 +6210,12 @@
       "nombre": "TST CACHAREL  AMOR AMOR EDT 100 ML",
       "precio": "24,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-cacharel-amor-amor-edt-100-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-cacharel-noa-edt-100-ml-tst": {
+      "nombre": "TST CACHAREL  NOA EDT 100 ML",
+      "precio": "35,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-cacharel-noa-edt-100-ml-tst.html",
       "en_stock": true
     },
     "tst-calvin-klein-ck-be-edt-100ml": {
