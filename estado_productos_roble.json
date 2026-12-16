@@ -858,12 +858,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-azzaro-the-most-wanted-edt-intense-100-ml.html",
       "en_stock": true
     },
-    "tst-fugazzi-parfum-1-exdp-100-ml": {
-      "nombre": "TST FUGAZZI PARFUM 1 ExDP 100 ML",
-      "precio": "119,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-fugazzi-parfum-1-exdp-100-ml.html",
-      "en_stock": true
-    },
     "tst-fugazzi-orange-crush-exdp-100-ml": {
       "nombre": "TST FUGAZZI ORANGE CRUSH ExDP 100 ML",
       "precio": "99,00 €",
@@ -3444,12 +3438,6 @@
       "nombre": "TST AL HARAMAIN AMBER OUD DUBAI NIGHT ExDP 75 ML",
       "precio": "35,00 €",
       "url": "https://elrobleperfumado.com/perfumes-arabes/tst-al-haramain-amber-oud-dubai-night-exdp-75-ml.html",
-      "en_stock": true
-    },
-    "tst-fugazzi-parfum-1-exdp-100-ml": {
-      "nombre": "TST FUGAZZI PARFUM 1 ExDP 100 ML",
-      "precio": "119,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-fugazzi-parfum-1-exdp-100-ml.html",
       "en_stock": true
     },
     "tst-fugazzi-orange-crush-exdp-100-ml": {
@@ -6216,6 +6204,12 @@
       "nombre": "TST BURBERRY MY BURBERRY EDP 90 ML",
       "precio": "53,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-burberry-my-burberry-edp-90-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-cacharel-amor-amor-edt-100-ml-tst": {
+      "nombre": "TST CACHAREL  AMOR AMOR EDT 100 ML",
+      "precio": "24,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-cacharel-amor-amor-edt-100-ml-tst.html",
       "en_stock": true
     },
     "tst-calvin-klein-ck-be-edt-100ml": {
