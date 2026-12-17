@@ -486,6 +486,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-caron-pour-un-homme-de-caron-edt-75-ml-tst": {
+      "nombre": "TST CARON POUR UN HOMME DE CARON EDT 75 ML TST",
+      "precio": "39,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-caron-pour-un-homme-de-caron-edt-75-ml-tst.html",
+      "en_stock": true
+    },
     "tst-valentino-v-vendetta-donna-edp-90-ml": {
       "nombre": "TST VALENTINO V VENDETTA DONNA EDP 90 ML",
       "precio": "73,00 €",
@@ -694,6 +700,12 @@
       "nombre": "TST MOSCHINO FOREVER SAILING EDT 100 ML",
       "precio": "33,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-moschino-forever-sailing-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-trussardi-primo-notte-blu-edp-100-ml": {
+      "nombre": "TST TRUSSARDI PRIMO NOTTE BLU EDP 100 ML",
+      "precio": "39,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-trussardi-primo-notte-blu-edp-100-ml.html",
       "en_stock": true
     },
     "tst-trussardi-primo-edp-100-ml": {
@@ -3058,6 +3070,18 @@
       "nombre": "TST VERSACE EROS HOMME EDT 100 ML",
       "precio": "42,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-eros-homme-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-versace-versace-pour-homme-edt-100-ml-tst": {
+      "nombre": "TST VERSACE VERSACE POUR HOMME EDT 100 ML",
+      "precio": "43,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-versace-pour-homme-edt-100-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst": {
+      "nombre": "TST ZADIG & VOLTAIRE ZADIG & VOLTAIRE THIS IS HIM EDT 100 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst.html",
       "en_stock": true
     }
   },
