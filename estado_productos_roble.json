@@ -18,12 +18,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-arabians-musk-edp-100-ml.html",
       "en_stock": true
     },
-    "tst-mancera-french-riviera-edp-120-ml": {
-      "nombre": "TST MANCERA FRENCH RIVIERA EDP 120 ML",
-      "precio": "73,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-french-riviera-edp-120-ml.html",
-      "en_stock": true
-    },
     "tst-houbigant-quelques-fleurs-l-original-edp-100-ml": {
       "nombre": "TST HOUBIGANT QUELQUES FLEURS L'ORIGINAL EDP 100 ML",
       "precio": "99,00 €",
@@ -70,6 +64,12 @@
       "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
       "precio": "49,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
+      "en_stock": true
+    },
+    "mancera-soleil-d-italie-edp-60-ml-regular": {
+      "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
+      "precio": "54,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-soleil-d-italie-edp-60-ml-regular.html",
       "en_stock": true
     }
   },
@@ -538,12 +538,6 @@
       "nombre": "TST MONTALE ARABIANS MUSK EDP 100 ML",
       "precio": "69,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-arabians-musk-edp-100-ml.html",
-      "en_stock": true
-    },
-    "tst-mancera-french-riviera-edp-120-ml": {
-      "nombre": "TST MANCERA FRENCH RIVIERA EDP 120 ML",
-      "precio": "73,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-french-riviera-edp-120-ml.html",
       "en_stock": true
     },
     "tst-acqua-di-genova-edt-100-ml": {
@@ -3114,12 +3108,6 @@
       "nombre": "TST MONTALE ARABIANS MUSK EDP 100 ML",
       "precio": "69,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-arabians-musk-edp-100-ml.html",
-      "en_stock": true
-    },
-    "tst-mancera-french-riviera-edp-120-ml": {
-      "nombre": "TST MANCERA FRENCH RIVIERA EDP 120 ML",
-      "precio": "73,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-french-riviera-edp-120-ml.html",
       "en_stock": true
     },
     "tst-houbigant-quelques-fleurs-l-original-edp-100-ml": {
