@@ -344,6 +344,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-lancome-miracle-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-paco-rabanne-ultraviolet-man-edt-100-ml": {
+      "nombre": "TST PACO RABANNE ULTRAVIOLET MAN EDT 100 ML",
+      "precio": "42,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-ultraviolet-man-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-roberto-verino-gold-bouquet-edp-90-ml": {
       "nombre": "TST ROBERTO VERINO GOLD BOUQUET EDP 90 ML",
       "precio": "24,00 €",
@@ -892,6 +898,12 @@
       "nombre": "M. MICALLEF PURE EXTREME NECTAR EDP 50 ML REGULAR",
       "precio": "69,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/m-micallef-pure-extreme-nectar-edp-50-ml.html",
+      "en_stock": true
+    },
+    "tst-bvlgari-man-wood-essence-parfum-100-ml": {
+      "nombre": "TST BVLGARI MAN WOOD ESSENCE PARFUM 100 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-bvlgari-man-wood-essence-parfum-100-ml.html",
       "en_stock": true
     },
     "tst-gucci-guilty-essence-pour-homme-edt-90-ml": {
@@ -2106,6 +2118,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-sisley-l-eau-revee-d-eliya-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-sisley-l-eau-revee-d-heubert-edt-100-ml": {
+      "nombre": "TST SISLEY L'EAU REVEE D'HEUBERT EDT 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-sisley-l-eau-revee-d-heubert-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-sisley-l-eau-revee-d-isa-edt-100-ml": {
       "nombre": "TST SISLEY L'EAU REVEE D'ISA EDT 100 ML",
       "precio": "55,00 €",
@@ -2628,6 +2646,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-jpg-le-beau-edt-125-ml.html",
       "en_stock": true
     },
+    "tst-bvlgari-man-wood-essence-edp-100-ml": {
+      "nombre": "TST BVLGARI MAN WOOD ESSENCE EDP 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-bvlgari-man-wood-essence-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-burberry-mr-burberry-edp-100-ml": {
       "nombre": "TST BURBERRY MR. BURBERRY EDP 100 ML",
       "precio": "44,00 €",
@@ -2674,6 +2698,12 @@
       "nombre": "TST CAROLINA HERRERA 212 SEXY MEN EDT 100 ML",
       "precio": "49,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-carolina-herrera-212-sexy-men-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-acqua-di-parma-colonia-intensa-edc-100-ml": {
+      "nombre": "TST ACQUA DI PARMA COLONIA INTENSA EDC 100 ML",
+      "precio": "56,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-colonia-intensa-edc-100-ml.html",
       "en_stock": true
     },
     "tst-hermes-terre-d-hermes-eau-intense-vetiver-edp-100-ml": {
@@ -2776,6 +2806,12 @@
       "nombre": "TST HERMES TERRE D'HERMES EDT 100  ML",
       "precio": "64,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-hermes-terre-d-hermes-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-paco-rabanne-ultraviolet-man-edt-100-ml": {
+      "nombre": "TST PACO RABANNE ULTRAVIOLET MAN EDT 100 ML",
+      "precio": "42,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-ultraviolet-man-edt-100-ml.html",
       "en_stock": true
     },
     "tst-chanel-allure-homme-edt-100-ml": {
@@ -2934,6 +2970,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-mandarina-duck-black-edt-100-ml-tst.html",
       "en_stock": true
     },
+    "tst-montblanc-legend-edt-100-ml-tst": {
+      "nombre": "TST MONTBLANC LEGEND EDT 100 ML",
+      "precio": "32,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-montblanc-legend-edt-100-ml-tst.html",
+      "en_stock": true
+    },
     "tst-trussardi-uomo-edt-100-ml-tst": {
       "nombre": "TST TRUSSARDI UOMO EDT 100 ML",
       "precio": "26,00 €",
@@ -2960,6 +3002,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-nina-ricci-nina-edt-50-ml": {
+      "nombre": "TST NINA RICCI NINA EDT 50 ML",
+      "precio": "29,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-nina-ricci-nina-edt-50-ml.html",
+      "en_stock": true
+    },
     "tst-lorenzo-villoresi-acqua-di-colonia-edt-100-ml": {
       "nombre": "TST LORENZO VILLORESI ACQUA DI COLONIA EDT 100 ML",
       "precio": "59,00 €",
@@ -3318,6 +3366,12 @@
       "nombre": "TST COURREGES L'EMPREINTE EDP 100 ML",
       "precio": "38,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-courreges-l-empreinte-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-carolina-herrera-la-bomba-intensa-edp-80-ml": {
+      "nombre": "TST CAROLINA HERRERA LA BOMBA INTENSA EDP 80 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carolina-herrera-la-bomba-intensa-edp-80-ml.html",
       "en_stock": true
     },
     "tst-giorgio-armani-armani-si-nude-bloom-edp-100-ml": {
