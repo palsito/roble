@@ -816,6 +816,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-calvin-klein-eternity-for-men-suede-essence-parfum-intense-100-ml.html",
       "en_stock": true
     },
+    "tst-prada-paradigme-le-parfum-edp-100-ml": {
+      "nombre": "TST PRADA PARADIGME LE PARFUM EDP 100 ML",
+      "precio": "72,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-prada-paradigme-le-parfum-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-tom-ford-fucking-fabulous-edp-50-ml": {
       "nombre": "TST TOM FORD FUCKING FABULOUS EDP 50 ML",
       "precio": "195,00 €",
@@ -1902,12 +1908,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-one-million-gold-edp-intense-100-ml.html",
       "en_stock": true
     },
-    "tst-loewe-paula-s-ibiza-eclectic-edt-100-ml": {
-      "nombre": "TST LOEWE PAULA'S IBIZA ECLECTIC EDT 100 ML",
-      "precio": "59,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-paula-s-ibiza-eclectic-edt-100-ml.html",
-      "en_stock": true
-    },
     "tst-daniel-josier-history-in-drops-volume-ii-edp-50-ml": {
       "nombre": "TST DANIEL JOSIER HISTORY IN DROPS VOLUME II EDP 50 ML",
       "precio": "68,00 €",
@@ -2394,6 +2394,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-nishane-karagoz-extrait-de-parfum-50-ml.html",
       "en_stock": true
     },
+    "tst-rosendo-mateu-6-edp-100-ml": {
+      "nombre": "TST ROSENDO MATEU 6 EDP 100 ML",
+      "precio": "74,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-rosendo-mateu-6-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-azzaro-azzaro-the-most-wanted-edp-intense-100-ml": {
       "nombre": "TST AZZARO AZZARO THE MOST WANTED EDP INTENSE 100 ML",
       "precio": "47,00 €",
@@ -2488,6 +2494,18 @@
       "nombre": "TST LOEWE ESENCIA POUR HOMME EDT 100 ML NUEVO FORMATO",
       "precio": "69,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-loewe-esencia-pour-homme-edt-100-ml-nuevo-formato.html",
+      "en_stock": true
+    },
+    "rosendo-mateu-3-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 3 EDP 100 ML REGULAR",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-3-edp-100-ml-regular.html",
+      "en_stock": true
+    },
+    "rosendo-mateu-2-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 2 EDP 100 ML REGULAR",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-2-edp-100-ml-regular.html",
       "en_stock": true
     },
     "tst-givenchy-gentleman-boisee-edp-100-ml": {
@@ -3032,6 +3050,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "rosendo-mateu-4-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-4-edp-100-ml-regular.html",
+      "en_stock": true
+    },
     "tst-hugo-boss-boss-bottled-beyond-woman-edp-100-ml": {
       "nombre": "TST HUGO BOSS BOSS BOTTLED BEYOND WOMAN EDP 100 ML",
       "precio": "52,00 €",
@@ -3750,6 +3774,12 @@
       "nombre": "CARNER BARCELONA SALADO EDP 100 ML REGULAR",
       "precio": "72,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/carner-barcelona-salado-edp-100-ml-regular.html",
+      "en_stock": true
+    },
+    "tst-hermes-barenia-edp-intense-100-ml": {
+      "nombre": "TST HERMES BARENIA EDP INTENSE 100 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-hermes-barenia-edp-intense-100-ml.html",
       "en_stock": true
     },
     "tst-simone-andreoli-born-from-fire-edp-intense-100-ml": {
@@ -4844,12 +4874,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-elie-saab-elixir-edp-100-ml-.html",
       "en_stock": true
     },
-    "tst-loewe-paula-s-ibiza-eclectic-edt-100-ml": {
-      "nombre": "TST LOEWE PAULA'S IBIZA ECLECTIC EDT 100 ML",
-      "precio": "59,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-paula-s-ibiza-eclectic-edt-100-ml.html",
-      "en_stock": true
-    },
     "tst-giorgio-armani-armani-si-passione-eclat-edp-100-ml": {
       "nombre": "TST GIORGIO ARMANI ARMANI SI PASSIONE ECLAT EDP 100 ML",
       "precio": "64,00 €",
@@ -5444,6 +5468,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-nishane-karagoz-extrait-de-parfum-50-ml.html",
       "en_stock": true
     },
+    "tst-rosendo-mateu-6-edp-100-ml": {
+      "nombre": "TST ROSENDO MATEU 6 EDP 100 ML",
+      "precio": "74,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-rosendo-mateu-6-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-loewe-solo-loewe-ella-edt-100-ml-nuevo-formato": {
       "nombre": "TST LOEWE SOLO LOEWE ELLA EDT 100 ML NUEVO FORMATO",
       "precio": "69,00 €",
@@ -5568,6 +5598,18 @@
       "nombre": "TST LOEWE AIRE EDT 100 ML",
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-aire-edt-100-ml.html",
+      "en_stock": true
+    },
+    "rosendo-mateu-3-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 3 EDP 100 ML REGULAR",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-3-edp-100-ml-regular.html",
+      "en_stock": true
+    },
+    "rosendo-mateu-2-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 2 EDP 100 ML REGULAR",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-2-edp-100-ml-regular.html",
       "en_stock": true
     },
     "tst-hermes-l-ombre-des-merveilles-edp-100-ml": {
@@ -5736,6 +5778,12 @@
       "nombre": "TST MUGLER ANGEL EDP 100 ML ESTRELLA",
       "precio": "64,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mugler-angel-edp-100-ml-estrella.html",
+      "en_stock": true
+    },
+    "tst-loewe-aura-floral-edp-100-mls": {
+      "nombre": "TST LOEWE AURA FLORAL EDP 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-aura-floral-edp-100-mls.html",
       "en_stock": true
     },
     "tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml": {
@@ -6522,18 +6570,6 @@
       "nombre": "TST ROCHAS  EAU DE ROCHAS EDT 100 ML",
       "precio": "30,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-rochas-eau-de-rochas-edt-100-ml-tst.html",
-      "en_stock": true
-    },
-    "tst-tous-tous-edp-90-ml-tst": {
-      "nombre": "TST TOUS TOUS EDP 90 ML",
-      "precio": "34,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tous-tous-edp-90-ml-tst.html",
-      "en_stock": true
-    },
-    "tst-versace-bright-crystal-edt-90-ml-tst": {
-      "nombre": "TST VERSACE BRIGHT CRYSTAL EDT 90 ML",
-      "precio": "44,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-bright-crystal-edt-90-ml-tst.html",
       "en_stock": true
     }
   }
