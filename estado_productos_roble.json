@@ -486,6 +486,24 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-azzaro-azzaro-the-most-wanted-parfum-100-ml": {
+      "nombre": "TST AZZARO AZZARO THE MOST WANTED PARFUM 100 ML",
+      "precio": "56,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-azzaro-the-most-wanted-parfum-100-ml.html",
+      "en_stock": true
+    },
+    "tst-valentino-v-vendetta-uomo-edp-90-ml": {
+      "nombre": "TST VALENTINO V VENDETTA UOMO EDP 90 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-valentino-v-vendetta-uomo-edp-90-ml.html",
+      "en_stock": true
+    },
+    "tst-hermes-terre-d-hermes-edt-200-ml": {
+      "nombre": "TST HERMES TERRE D'HERMES EDT 200  ML",
+      "precio": "99,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-hermes-terre-d-hermes-edt-200-ml.html",
+      "en_stock": true
+    },
     "tst-lorenzo-villoresi-acqua-di-colonia-edt-100-ml": {
       "nombre": "TST LORENZO VILLORESI ACQUA DI COLONIA EDT 100 ML",
       "precio": "59,00 €",
@@ -1042,12 +1060,6 @@
       "nombre": "TST JACADI LE BEBE EAU DE SENTEUR 100 ML",
       "precio": "22,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-jacadi-le-bebe-eau-de-senteur-100-ml.html",
-      "en_stock": true
-    },
-    "tst-azzaro-azzaro-the-most-wanted-parfum-100-ml": {
-      "nombre": "TST AZZARO AZZARO THE MOST WANTED PARFUM 100 ML",
-      "precio": "56,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-azzaro-the-most-wanted-parfum-100-ml.html",
       "en_stock": true
     },
     "tst-electimuss-imperium-edp-100-ml": {
@@ -1946,7 +1958,7 @@
     },
     "tst-giorgio-armani-acqua-di-gio-profondo-parfum-100-ml": {
       "nombre": "TST GIORGIO ARMANI ACQUA DI GIO PROFONDO PARFUM 100 ML",
-      "precio": "65,00 €",
+      "precio": "66,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-acqua-di-gio-profondo-parfum-100-ml.html",
       "en_stock": true
     },
@@ -1960,6 +1972,12 @@
       "nombre": "TST 4711 ACQUA COLONIA INTENSE LAGOONS OF LAOS EDC 170 ML",
       "precio": "19,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-4711-acqua-colonia-intense-lagoons-of-laos-edc-170-ml.html",
+      "en_stock": true
+    },
+    "tst-giorgio-armani-acqua-di-gio-parfum-100-ml": {
+      "nombre": "TST GIORGIO ARMANI ACQUA DI GIO PARFUM 100 ML",
+      "precio": "65,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-acqua-di-gio-parfum-100-ml.html",
       "en_stock": true
     },
     "tst-liquides-imaginaires-desert-suave-edp-100-ml-": {
@@ -2574,6 +2592,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-issey-miyake-fusion-d-iseey-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-issey-miyake-nuit-d-iseey-pour-homme-parfum-125-ml": {
+      "nombre": "TST ISSEY MIYAKE NUIT D'ISEEY POUR HOMME PARFUM 125 ML",
+      "precio": "49,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-issey-miyake-nuit-d-iseey-pour-homme-parfum-125-ml.html",
+      "en_stock": true
+    },
     "tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml": {
       "nombre": "TST ANGEL SCHLESSER CITRUS POMELO EAU FRAICHE EDT 100 ML",
       "precio": "18,00 €",
@@ -2976,6 +3000,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-montblanc-legend-edt-100-ml-tst.html",
       "en_stock": true
     },
+    "tst-paco-rabanne-one-million-edt-100-ml-tst": {
+      "nombre": "TST PACO RABANNE ONE MILLION EDT 100 ML",
+      "precio": "53,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-one-million-edt-100-ml-tst.html",
+      "en_stock": true
+    },
     "tst-trussardi-uomo-edt-100-ml-tst": {
       "nombre": "TST TRUSSARDI UOMO EDT 100 ML",
       "precio": "26,00 €",
@@ -3002,6 +3032,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-hugo-boss-boss-bottled-beyond-woman-edp-100-ml": {
+      "nombre": "TST HUGO BOSS BOSS BOTTLED BEYOND WOMAN EDP 100 ML",
+      "precio": "52,00 €",
+      "url": "https://elrobleperfumado.com/home/tst-hugo-boss-boss-bottled-beyond-woman-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-nina-ricci-nina-edt-50-ml": {
       "nombre": "TST NINA RICCI NINA EDT 50 ML",
       "precio": "29,00 €",
@@ -5286,6 +5322,12 @@
       "nombre": "TST GUERLAIN AQUA ALLEGORIA NEROLIA VETIVER EDT 125 ML",
       "precio": "54,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-aqua-allegoria-nerolia-vetiver-edt-125-ml.html",
+      "en_stock": true
+    },
+    "tst-yves-saint-laurent-libre-intense-edp-90-ml": {
+      "nombre": "TST YVES SAINT LAURENT LIBRE INTENSE EDP 90 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-yves-saint-laurent-libre-intense-edp-90-ml.html",
       "en_stock": true
     },
     "tst-guerlain-aqua-allegoria-nettare-di-sole-edt-125-ml": {
