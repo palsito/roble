@@ -1,5 +1,11 @@
 {
   "https://elrobleperfumado.com/perfumes-nicho": {
+    "rosendo-mateu-4-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-4-edp-100-ml-regular.html",
+      "en_stock": true
+    },
     "tst-montale-herbal-aquatica-edp-100-ml": {
       "nombre": "TST MONTALE HERBAL AQUATICA EDP 100 ML",
       "precio": "69,00 €",
@@ -64,12 +70,6 @@
       "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
       "precio": "49,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
-      "en_stock": true
-    },
-    "mancera-soleil-d-italie-edp-60-ml-regular": {
-      "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
-      "precio": "54,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-soleil-d-italie-edp-60-ml-regular.html",
       "en_stock": true
     }
   },
@@ -486,6 +486,18 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-valentino-v-vendetta-donna-edp-90-ml": {
+      "nombre": "TST VALENTINO V VENDETTA DONNA EDP 90 ML",
+      "precio": "73,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-valentino-v-vendetta-donna-edp-90-ml.html",
+      "en_stock": true
+    },
+    "rosendo-mateu-4-edp-100-ml-regular": {
+      "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-4-edp-100-ml-regular.html",
+      "en_stock": true
+    },
     "tst-azzaro-azzaro-the-most-wanted-parfum-100-ml": {
       "nombre": "TST AZZARO AZZARO THE MOST WANTED PARFUM 100 ML",
       "precio": "56,00 €",
@@ -874,6 +886,12 @@
       "nombre": "TST AL HARAMAIN AMBER OUD DUBAI NIGHT ExDP 75 ML",
       "precio": "35,00 €",
       "url": "https://elrobleperfumado.com/perfumes-arabes/tst-al-haramain-amber-oud-dubai-night-exdp-75-ml.html",
+      "en_stock": true
+    },
+    "tst-azzaro-azzaro-pour-homme-edt-200-ml": {
+      "nombre": "TST AZZARO AZZARO POUR HOMME EDT 200 ML",
+      "precio": "39,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-azzaro-azzaro-pour-homme-edt-200-ml.html",
       "en_stock": true
     },
     "tst-azzaro-wanted-tonic-edt-100-ml": {
@@ -1980,6 +1998,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-acqua-di-gio-parfum-100-ml.html",
       "en_stock": true
     },
+    "tst-giorgio-armani-acqua-di-gio-profondo-edp-100-ml": {
+      "nombre": "TST GIORGIO ARMANI ACQUA DI GIO PROFONDO EDP 100 ML",
+      "precio": "62,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-acqua-di-gio-profondo-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-liquides-imaginaires-desert-suave-edp-100-ml-": {
       "nombre": "TST LIQUIDES IMAGINAIRES DESERT SUAVE EDP 100 ML",
       "precio": "99,00 €",
@@ -3035,21 +3059,15 @@
       "precio": "42,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-eros-homme-edt-100-ml.html",
       "en_stock": true
-    },
-    "tst-versace-versace-pour-homme-edt-100-ml-tst": {
-      "nombre": "TST VERSACE VERSACE POUR HOMME EDT 100 ML",
-      "precio": "43,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-versace-pour-homme-edt-100-ml-tst.html",
-      "en_stock": true
-    },
-    "tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst": {
-      "nombre": "TST ZADIG & VOLTAIRE ZADIG & VOLTAIRE THIS IS HIM EDT 100 ML",
-      "precio": "44,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst.html",
-      "en_stock": true
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-guerlain-le-petite-robe-noire-edp-100-mls": {
+      "nombre": "TST GUERLAIN LE PETITE ROBE NOIRE  EDP 100 ML",
+      "precio": "64,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-le-petite-robe-noire-edp-100-mls.html",
+      "en_stock": true
+    },
     "rosendo-mateu-4-edp-100-ml-regular": {
       "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
       "precio": "79,00 €",
@@ -5882,6 +5900,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-angel-schlesser-te-de-grosella-eau-fraiche-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-givenchy-interdit-edp-80-ml": {
+      "nombre": "TST GIVENCHY L'INTERDIT EDP 80 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-givenchy-interdit-edp-80-ml.html",
+      "en_stock": true
+    },
     "tst-roberto-verino-mellow-edt-90-ml": {
       "nombre": "TST ROBERTO VERINO MELLOW EDT 90 ML",
       "precio": "15,00 €",
@@ -6144,6 +6168,12 @@
       "nombre": "TST ELIE SAAB LE PARFUM EDP 90 ML",
       "precio": "47,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-elie-saab-le-parfum-edp-90-ml.html",
+      "en_stock": true
+    },
+    "tst-chanel-numero-5-edp-100-ml": {
+      "nombre": "TST CHANEL NUMERO 5 EDP 100 ML",
+      "precio": "105,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-numero-5-edp-100-ml.html",
       "en_stock": true
     },
     "tst-hugo-boss-the-scent-for-her-edp-50-ml": {
@@ -6570,6 +6600,18 @@
       "nombre": "TST ROCHAS  EAU DE ROCHAS EDT 100 ML",
       "precio": "30,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-rochas-eau-de-rochas-edt-100-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-tous-tous-edp-90-ml-tst": {
+      "nombre": "TST TOUS TOUS EDP 90 ML",
+      "precio": "34,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tous-tous-edp-90-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-versace-bright-crystal-edt-90-ml-tst": {
+      "nombre": "TST VERSACE BRIGHT CRYSTAL EDT 90 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-bright-crystal-edt-90-ml-tst.html",
       "en_stock": true
     }
   }
