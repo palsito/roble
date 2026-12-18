@@ -254,12 +254,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-prada-candy-night-edp-80-ml.html",
       "en_stock": true
     },
-    "tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml": {
-      "nombre": "TST ANGEL SCHLESSER CITRUS POMELO EAU FRAICHE EDT 100 ML",
-      "precio": "18,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml.html",
-      "en_stock": true
-    },
     "tst-angel-schlesser-citrus-marino-eau-fraiche-edt-100-ml": {
       "nombre": "TST ANGEL SCHLESSER CITRUS MARINO EAU FRAICHE EDT 100 ML",
       "precio": "19,00 €",
@@ -270,12 +264,6 @@
       "nombre": "TST PACO RABANNE POUR HOMME EDT 100 ML",
       "precio": "30,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-pour-homme-edt-100-ml.html",
-      "en_stock": true
-    },
-    "tst-angel-schlesser-te-de-grosella-eau-fraiche-edt-100-ml": {
-      "nombre": "TST ANGEL SCHLESSER TE DE GROSELLA EAU FRAICHE EDT 100 ML",
-      "precio": "16,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-angel-schlesser-te-de-grosella-eau-fraiche-edt-100-ml.html",
       "en_stock": true
     },
     "tst-roberto-verino-mellow-edt-90-ml": {
@@ -694,12 +682,6 @@
       "nombre": "TST ACQUA DI PARMA COLONIA EDC 100 ML EDICION LIMITADA",
       "precio": "63,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-colonia-edc-100-ml-edicion-limitada.html",
-      "en_stock": true
-    },
-    "tst-angel-schlesser-tea-of-the-night-edt-100-ml": {
-      "nombre": "TST ANGEL SCHLESSER TEA OF THE NIGHT EDT 100 ML",
-      "precio": "15,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-tea-of-the-night-edt-100-ml.html",
       "en_stock": true
     },
     "tst-dolce-gabbana-k-by-dolce-gabbana-parfum-50-ml": {
@@ -2592,12 +2574,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-inmense-peony-edt-100-ml.html",
       "en_stock": true
     },
-    "tst-angel-schlesser-profound-orange-wood-edt-100-ml": {
-      "nombre": "TST ANGEL SCHLESSER PROFOUND ORANGE WOOD EDT 100 ML",
-      "precio": "12,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-profound-orange-wood-edt-100-ml.html",
-      "en_stock": true
-    },
     "tst-dolce-gabbana-k-by-dolce-gabbana-edp-100-ml": {
       "nombre": "TST DOLCE & GABBANA K BY DOLCE & GABBANA EDP 100 ML",
       "precio": "52,00 €",
@@ -2614,12 +2590,6 @@
       "nombre": "TST ISSEY MIYAKE NUIT D'ISEEY POUR HOMME PARFUM 125 ML",
       "precio": "49,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-issey-miyake-nuit-d-iseey-pour-homme-parfum-125-ml.html",
-      "en_stock": true
-    },
-    "tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml": {
-      "nombre": "TST ANGEL SCHLESSER CITRUS POMELO EAU FRAICHE EDT 100 ML",
-      "precio": "18,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml.html",
       "en_stock": true
     },
     "tst-christian-dior-sauvage-parfum-100-ml": {
@@ -3282,12 +3252,6 @@
       "nombre": "TST VERSACE YELLOW DIAMOND INTENSE EDP 90 ML",
       "precio": "54,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-yellow-diamond-intense-edp-90-ml.html",
-      "en_stock": true
-    },
-    "tst-angel-schlesser-tea-of-the-night-edt-100-ml": {
-      "nombre": "TST ANGEL SCHLESSER TEA OF THE NIGHT EDT 100 ML",
-      "precio": "15,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-tea-of-the-night-edt-100-ml.html",
       "en_stock": true
     },
     "tst-montale-starry-nights-edp-100-ml": {
@@ -5784,6 +5748,12 @@
       "nombre": "TST ISSEY MIYAKE L'EAU D'ISSEY ROSE & ROSE EDP INTENSE  90 ML",
       "precio": "42,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-issey-miyake-l-eau-d-issey-rose-rose-edp-intense-90-ml.html",
+      "en_stock": true
+    },
+    "tst-chanel-19-edp-100-ml": {
+      "nombre": "TST CHANEL 19 EDP 100 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-19-edp-100-ml.html",
       "en_stock": true
     },
     "tst-dkny-woman-edp-100-ml": {
