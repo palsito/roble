@@ -702,12 +702,6 @@
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-creed-milesime-imperial-edp-100-mlss.html",
       "en_stock": true
     },
-    "tst-creed-aventus-edp-100-ml": {
-      "nombre": "TST CREED AVENTUS EDP 100 ML",
-      "precio": "199,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-creed-aventus-edp-100-ml.html",
-      "en_stock": true
-    },
     "tst-calvin-klein-euphoria-men-edt-100-ml": {
       "nombre": "CALVIN KLEIN EUPHORIA MEN EDT 100 ML REGULAR",
       "precio": "29,00 €",
@@ -1806,12 +1800,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-ramon-monegal-umbra-edp-100-ml.html",
       "en_stock": true
     },
-    "tst-versace-eros-homme-parfum-100-ml": {
-      "nombre": "TST VERSACE EROS HOMME PARFUM 100 ML",
-      "precio": "57,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-eros-homme-parfum-100-ml.html",
-      "en_stock": true
-    },
     "tst-moschino-toy-boy-pearl-edp-100-ml": {
       "nombre": "TST MOSCHINO TOY 2 PEARL EDP 100 ML",
       "precio": "39,00 €",
@@ -2698,6 +2686,12 @@
       "nombre": "TST ACQUA DI PARMA COLONIA PURA EDC 100 ML",
       "precio": "56,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-colonia-pura-edc-100-ml.html",
+      "en_stock": true
+    },
+    "tst-carolina-herrera-212-vip-black-men-edp-100-ml-": {
+      "nombre": "TST CAROLINA HERRERA 212 VIP BLACK MEN EDP 100 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-carolina-herrera-212-vip-black-men-edp-100-ml-.html",
       "en_stock": true
     },
     "tst-armand-basi-basi-homme-rectangular-edt-125-ml": {
