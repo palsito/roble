@@ -5618,12 +5618,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-trussardi-sound-of-donna-edp-100-ml.html",
       "en_stock": true
     },
-    "tst-elie-saab-le-parfum-royal-edp-90-ml": {
-      "nombre": "TST ELIE SAAB LE PARFUM ROYAL EDP 90 ML",
-      "precio": "45,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-elie-saab-le-parfum-royal-edp-90-ml.html",
-      "en_stock": true
-    },
     "tst-angel-schlesser-citrus-marino-eau-fraiche-edt-100-ml": {
       "nombre": "TST ANGEL SCHLESSER CITRUS MARINO EAU FRAICHE EDT 100 ML",
       "precio": "19,00 €",
@@ -5634,12 +5628,6 @@
       "nombre": "TST ISSEY MIYAKE L'EAU D'ISSEY ROSE & ROSE EDP INTENSE  90 ML",
       "precio": "42,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-issey-miyake-l-eau-d-issey-rose-rose-edp-intense-90-ml.html",
-      "en_stock": true
-    },
-    "tst-chanel-19-edp-100-ml": {
-      "nombre": "TST CHANEL 19 EDP 100 ML",
-      "precio": "89,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-19-edp-100-ml.html",
       "en_stock": true
     },
     "tst-dkny-woman-edp-100-ml": {
@@ -5898,6 +5886,12 @@
       "nombre": "TST CHANEL CHANCE EAU TENDRE EDT 100 ML",
       "precio": "89,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-chance-eau-tendre-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-chanel-gabrielle-edp-100-ml": {
+      "nombre": "TST CHANEL GABRIELLE EDP 100 ML",
+      "precio": "94,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-gabrielle-edp-100-ml.html",
       "en_stock": true
     },
     "tst-kenzo-amour-edp-100-ml": {
@@ -6186,6 +6180,12 @@
       "nombre": "TST CHANEL  CHANCE EDP 100 ML",
       "precio": "94,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-chance-edp-100-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-chanel-coco-edt-100-ml-tst": {
+      "nombre": "TST CHANEL  COCO EDT 100 ML",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-coco-edt-100-ml-tst.html",
       "en_stock": true
     },
     "tst-chanel-cristalle-edp-100-ml-tst": {
