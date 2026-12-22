@@ -332,10 +332,22 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-kenzo-amour-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-bvlgari-aqua-marine-pour-homme-edt-100-ml": {
+      "nombre": "TST BVLGARI AQUA MARINE POUR HOMME EDT 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-bvlgari-aqua-marine-pour-homme-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-lancome-miracle-edp-100-ml": {
       "nombre": "TST LANCOME MIRACLE EDP 100 ML",
       "precio": "62,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-lancome-miracle-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-christian-dior-escale-a-portofino-edt-125-ml": {
+      "nombre": "TST CHRISTIAN DIOR ESCALE A PORTOFINO EDT 125 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-escale-a-portofino-edt-125-ml.html",
       "en_stock": true
     },
     "tst-paco-rabanne-ultraviolet-man-edt-100-ml": {
@@ -1908,6 +1920,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-acqua-di-gio-profondo-parfum-100-ml.html",
       "en_stock": true
     },
+    "tst-paco-rabanne-invictus-parfum-100-ml": {
+      "nombre": "TST PACO RABANNE INVICTUS PARFUM 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-invictus-parfum-100-ml.html",
+      "en_stock": true
+    },
     "tst-4711-acqua-colonia-intense-pure-breeze-of-himalaya-edc-170-ml": {
       "nombre": "TST 4711 ACQUA COLONIA INTENSE PURE BREEZE OF HIMALAYA EDC 170 ML",
       "precio": "19,00 €",
@@ -2772,6 +2790,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-light-blue-pour-homme-edt-125-ml.html",
       "en_stock": true
     },
+    "tst-bvlgari-aqua-marine-pour-homme-edt-100-ml": {
+      "nombre": "TST BVLGARI AQUA MARINE POUR HOMME EDT 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-bvlgari-aqua-marine-pour-homme-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-hugo-boss-the-scent-for-him-edt-100-ml": {
       "nombre": "TST HUGO BOSS THE SCENT FOR HIM EDT 100 ML",
       "precio": "42,00 €",
@@ -2987,9 +3011,21 @@
       "precio": "43,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-versace-pour-homme-edt-100-ml-tst.html",
       "en_stock": true
+    },
+    "tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst": {
+      "nombre": "TST ZADIG & VOLTAIRE ZADIG & VOLTAIRE THIS IS HIM EDT 100 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst.html",
+      "en_stock": true
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-burberry-goddess-amber-vanilla-edp-intense-100-ml": {
+      "nombre": "TST BURBERRY GODDESS AMBER VANILLA EDP INTENSE 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-burberry-goddess-amber-vanilla-edp-intense-100-ml.html",
+      "en_stock": true
+    },
     "tst-britney-spears-midnight-fantasy-edp-100-mlss": {
       "nombre": "TST BRITNEY SPEARS MIDNIGHT FANTASY EDP 100 ML",
       "precio": "18,00 €",
@@ -4478,6 +4514,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-el-ganso-hey-sunshine-edt-125-ml.html",
       "en_stock": true
     },
+    "tst-bvlgari-omnia-coral-edt-100-ml": {
+      "nombre": "TST BVLGARI OMNIA CORAL EDT 100 ML",
+      "precio": "72,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-bvlgari-omnia-coral-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-acqua-di-parma-colonia-club-edc-180-ml": {
       "nombre": "TST ACQUA DI PARMA COLONIA C.L.U.B EDC 180 ML",
       "precio": "82,00 €",
@@ -5004,6 +5046,12 @@
       "nombre": "TST MANCERA BLACK GOLD EDP 120 ML",
       "precio": "74,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-black-gold-edp-120-ml.html",
+      "en_stock": true
+    },
+    "tst-jpg-divine-edp-100-ml": {
+      "nombre": "TST JPG DIVINE EDP 100 ML",
+      "precio": "64,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-jpg-divine-edp-100-ml.html",
       "en_stock": true
     },
     "electimuss-imperium-edp-100-ml-regular": {
@@ -6096,6 +6144,12 @@
       "nombre": "TST ZADIG & VOLTAIRE ZADIG & VOLTAIRE THIS IS HER EDP 100 ML",
       "precio": "56,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-zadig-voltaire-zadig-voltaire-this-is-her-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-christian-dior-escale-a-portofino-edt-125-ml": {
+      "nombre": "TST CHRISTIAN DIOR ESCALE A PORTOFINO EDT 125 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-escale-a-portofino-edt-125-ml.html",
       "en_stock": true
     },
     "tst-chloe-chloe-edp-75-ml": {
