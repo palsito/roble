@@ -74,6 +74,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-descatalogados": {
+    "tst-bvlgari-aqua-divina-edt-65-ml-ss": {
+      "nombre": "TST BVLGARI AQUA DIVINA EDT 65 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-bvlgari-aqua-divina-edt-65-ml-ss.html",
+      "en_stock": true
+    },
     "tst-montale-herbal-aquatica-edp-100-ml": {
       "nombre": "TST MONTALE HERBAL AQUATICA EDP 100 ML",
       "precio": "69,00 €",
@@ -258,6 +264,12 @@
       "nombre": "TST PRADA CANDY NIGHT EDP 80 ML",
       "precio": "62,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-prada-candy-night-edp-80-ml.html",
+      "en_stock": true
+    },
+    "tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml": {
+      "nombre": "TST ANGEL SCHLESSER CITRUS POMELO EAU FRAICHE EDT 100 ML",
+      "precio": "18,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-angel-schlesser-citrus-pomelo-eau-fraiche-edt-100-ml.html",
       "en_stock": true
     },
     "tst-angel-schlesser-citrus-marino-eau-fraiche-edt-100-ml": {
@@ -724,6 +736,12 @@
       "nombre": "TST ACQUA DI PARMA COLONIA EDC 100 ML EDICION LIMITADA",
       "precio": "63,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-colonia-edc-100-ml-edicion-limitada.html",
+      "en_stock": true
+    },
+    "tst-angel-schlesser-tea-of-the-night-edt-100-ml": {
+      "nombre": "TST ANGEL SCHLESSER TEA OF THE NIGHT EDT 100 ML",
+      "precio": "15,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-tea-of-the-night-edt-100-ml.html",
       "en_stock": true
     },
     "tst-dolce-gabbana-k-by-dolce-gabbana-parfum-50-ml": {
@@ -1530,6 +1548,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-tonka-cola-edp-120-ml.html",
       "en_stock": true
     },
+    "tst-hugo-boss-boss-bottled-bold-citrus-edp-100-ml": {
+      "nombre": "TST HUGO BOSS BOSS BOTTLED BOLD CITRUS EDP 100 ML",
+      "precio": "48,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-hugo-boss-boss-bottled-bold-citrus-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-dolce-gabbana-light-blue-pour-homme-capri-in-love-edt-100-ml": {
       "nombre": "TST DOLCE & GABBANA LIGHT BLUE POUR HOMME CAPRI IN LOVE EDT...",
       "precio": "52,00 €",
@@ -2070,6 +2094,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/electimuss-imperium-edp-100-ml-regular.html",
       "en_stock": true
     },
+    "tst-prada-luna-rossa-ocean-edt-100-ml": {
+      "nombre": "TST PRADA LUNA ROSSA OCEAN EDT 100 ML",
+      "precio": "49,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-prada-luna-rossa-ocean-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-prada-infusion-de-figue-edp-100-ml": {
       "nombre": "TST PRADA INFUSION DE FIGUE EDP 100 ML",
       "precio": "54,00 €",
@@ -2562,6 +2592,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-jardin-exclusif-edp-120-ml.html",
       "en_stock": true
     },
+    "tst-hugo-boss-boss-bottled-men-edp-100-ml": {
+      "nombre": "TST HUGO BOSS BOSS BOTTLED MEN EDP 100 ML",
+      "precio": "47,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-hugo-boss-boss-bottled-men-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-acqua-di-parma-colonia-futura-edc-100-ml": {
       "nombre": "TST ACQUA DI PARMA COLONIA FUTURA EDC 100 ML",
       "precio": "56,00 €",
@@ -2778,6 +2814,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-acqua-di-parma-colonia-intensa-edc-100-ml.html",
       "en_stock": true
     },
+    "tst-christian-dior-eau-sauvage-edt-100-ml": {
+      "nombre": "TST CHRISTIAN DIOR EAU SAUVAGE  EDT 100 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-christian-dior-eau-sauvage-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-hermes-terre-d-hermes-eau-intense-vetiver-edp-100-ml": {
       "nombre": "TST HERMES TERRE D'HERMES  EAU INTENSE VETIVER EDP 100  ML",
       "precio": "69,00 €",
@@ -2902,6 +2944,12 @@
       "nombre": "TST CHANEL BLEU EDT 100 ML",
       "precio": "89,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-chanel-bleu-edt-100-ml.html",
+      "en_stock": true
+    },
+    "tst-paco-rabanne-invictus-edt-100-ml": {
+      "nombre": "TST PACO RABANNE INVICTUS EDT 100 ML",
+      "precio": "52,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-paco-rabanne-invictus-edt-100-ml.html",
       "en_stock": true
     },
     "tst-angel-schlesser-bergamota-edt-100-ml-tst": {
@@ -3080,6 +3128,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-bvlgari-aqua-divina-edt-65-ml-ss": {
+      "nombre": "TST BVLGARI AQUA DIVINA EDT 65 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-bvlgari-aqua-divina-edt-65-ml-ss.html",
+      "en_stock": true
+    },
     "tst-lancome-la-vie-est-belle-l-elixir-edp-100-ml": {
       "nombre": "TST LANCOME LA VIE EST BELLE L'ELIXIR EDP 100 ML",
       "precio": "82,00 €",
@@ -5762,6 +5816,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-cedrat-boise-edp-120-ml-regular.html",
       "en_stock": true
     },
+    "tst-dolce-gabbana-the-only-one-intense-edp-100-ml": {
+      "nombre": "TST DOLCE & GABBANA THE ONLY ONE INTENSE EDP 100 ML",
+      "precio": "58,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-dolce-gabbana-the-only-one-intense-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-givenchy-irresistible-givenchy-edp-80-ml": {
       "nombre": "TST GIVENCHY IRRESISTIBLE GIVENCHY EDP 80 ML",
       "precio": "52,00 €",
@@ -5874,6 +5934,12 @@
       "nombre": "TST GIORGIO ARMANI MY WAY EDP 90 ML",
       "precio": "62,00 €",
       "url": "https://elrobleperfumado.com/home/tst-giorgio-armani-my-way-edp-90-ml.html",
+      "en_stock": true
+    },
+    "tst-nina-ricci-bella-les-belles-de-nina-edt-80-ml": {
+      "nombre": "TST NINA RICCI BELLA LES BELLES DE NINA EDT 80 ML",
+      "precio": "36,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-nina-ricci-bella-les-belles-de-nina-edt-80-ml.html",
       "en_stock": true
     },
     "tst-juicy-couture-viva-la-juicy-edp-100-ml": {
@@ -6308,6 +6374,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-cacharel-anais-anais-l-original-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-carolina-herrera-good-girl-zapato-edp-80-ml": {
+      "nombre": "TST CAROLINA HERRERA GOOD GIRL ZAPATO EDP 80 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carolina-herrera-good-girl-zapato-edp-80-ml.html",
+      "en_stock": true
+    },
     "tst-guerlain-mon-guerlain-edp-100-ml": {
       "nombre": "TST GUERLAIN MON GUERLAIN EDP 100 ML",
       "precio": "69,00 €",
@@ -6366,6 +6438,12 @@
       "nombre": "TST BURBERRY MY BURBERRY EDP 90 ML",
       "precio": "53,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-burberry-my-burberry-edp-90-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-bvlgari-bvlgari-pour-femme-edp-100-ml-tst": {
+      "nombre": "TST BVLGARI BVLGARI POUR FEMME EDP 100 ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-bvlgari-bvlgari-pour-femme-edp-100-ml-tst.html",
       "en_stock": true
     },
     "tst-cacharel-amor-amor-edt-100-ml-tst": {
@@ -6432,6 +6510,12 @@
       "nombre": "TST CHANEL  COCO EDT 100 ML",
       "precio": "84,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-coco-edt-100-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-chanel-coco-mademoiselleedt-edt-100-ml-": {
+      "nombre": "TST CHANEL  COCO MADEMOISELLE EDT 100 ML",
+      "precio": "89,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-coco-mademoiselleedt-edt-100-ml-.html",
       "en_stock": true
     },
     "tst-chanel-cristalle-edp-100-ml-tst": {
