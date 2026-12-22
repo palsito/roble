@@ -1824,12 +1824,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-cosmic-pepper-edp-120-ml.html",
       "en_stock": true
     },
-    "tst-mancera-red-tobacco-intense-edp-120-ml": {
-      "nombre": "TST MANCERA RED TOBACCO INTENSE EDP 120 ML",
-      "precio": "99,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-red-tobacco-intense-edp-120-ml.html",
-      "en_stock": true
-    },
     "tst-paco-rabanne-one-million-gold-edp-intense-100-ml": {
       "nombre": "TST PACO RABANNE ONE MILLION GOLD EDP INTENSE 100 ML",
       "precio": "64,00 €",
@@ -2536,6 +2530,12 @@
       "nombre": "TST DOLCE & GABBANA K BY DOLCE & GABBANA EDP 100 ML",
       "precio": "52,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-k-by-dolce-gabbana-edp-100-ml.html",
+      "en_stock": true
+    },
+    "mancera-cedrat-boise-edp-120-ml-regular": {
+      "nombre": "MANCERA CEDRAT BOISE EDP 120 ML REGULAR",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-cedrat-boise-edp-120-ml-regular.html",
       "en_stock": true
     },
     "tst-issey-miyake-fusion-d-iseey-edt-100-ml": {
@@ -4724,12 +4724,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-cosmic-pepper-edp-120-ml.html",
       "en_stock": true
     },
-    "tst-mancera-red-tobacco-intense-edp-120-ml": {
-      "nombre": "TST MANCERA RED TOBACCO INTENSE EDP 120 ML",
-      "precio": "99,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-red-tobacco-intense-edp-120-ml.html",
-      "en_stock": true
-    },
     "tst-jpg-divine-le-parfum-edp-intense-100-ml": {
       "nombre": "TST JPG DIVINE LE PARFUM EDP INTENSE 100 ML",
       "precio": "67,00 €",
@@ -5186,6 +5180,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-dylan-puple-woman-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-mancera-roses-vanille-edp-120-ml": {
+      "nombre": "TST MANCERA ROSES VANILLE EDP 120 ML",
+      "precio": "69,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-roses-vanille-edp-120-ml.html",
+      "en_stock": true
+    },
     "tst-rochas-eau-de-rochas-escapade-au-soleil-edt-100-ml": {
       "nombre": "TST ROCHAS EAU DE ROCHAS ESCAPADE AU SOLEIL EDT 100 ML",
       "precio": "35,00 €",
@@ -5282,6 +5282,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-coco-vanille-edp-120-ml.html",
       "en_stock": true
     },
+    "tst-mancera-aoud-lemon-mint-edp-120-ml": {
+      "nombre": "TST MANCERA AOUD LEMON MINT EDP 120 ML",
+      "precio": "74,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-aoud-lemon-mint-edp-120-ml.html",
+      "en_stock": true
+    },
     "tst-chanel-allure-sensuelle-edp-100-ml-": {
       "nombre": "TST CHANEL ALLURE SENSUELLE EDP 100 ML",
       "precio": "110,00 €",
@@ -5302,7 +5308,7 @@
     },
     "tst-montale-paris-chocolate-greedy-edp-100-ml": {
       "nombre": "TST MONTALE PARIS CHOCOLATE GREEDY EDP 100 ML",
-      "precio": "63,00 €",
+      "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-montale-paris-chocolate-greedy-edp-100-ml.html",
       "en_stock": true
     },
@@ -5570,6 +5576,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-j-adore-infinissime-edp-100-ml.html",
       "en_stock": true
     },
+    "mancera-cedrat-boise-edp-120-ml-regular": {
+      "nombre": "MANCERA CEDRAT BOISE EDP 120 ML REGULAR",
+      "precio": "84,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-cedrat-boise-edp-120-ml-regular.html",
+      "en_stock": true
+    },
     "tst-givenchy-irresistible-givenchy-edp-80-ml": {
       "nombre": "TST GIVENCHY IRRESISTIBLE GIVENCHY EDP 80 ML",
       "precio": "52,00 €",
@@ -5628,6 +5640,12 @@
       "nombre": "TST MUGLER ANGEL EDP 100 ML ESTRELLA",
       "precio": "64,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mugler-angel-edp-100-ml-estrella.html",
+      "en_stock": true
+    },
+    "tst-loewe-aura-floral-edp-100-mls": {
+      "nombre": "TST LOEWE AURA FLORAL EDP 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-aura-floral-edp-100-mls.html",
       "en_stock": true
     },
     "tst-christian-dior-joy-intense-edp-90-ml": {
