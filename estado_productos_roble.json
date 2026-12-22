@@ -224,12 +224,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carlotha-ray-poire-santal-blanc-edp-50ml.html",
       "en_stock": true
     },
-    "tst-ralph-lauren-ralph-edt-50-ml": {
-      "nombre": "TST RALPH LAUREN RALPH EDT 50 ML",
-      "precio": "29,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-ralph-lauren-ralph-edt-50-ml.html",
-      "en_stock": true
-    },
     "tst-guerlain-le-petite-robe-noire-legere-edp-100-ml": {
       "nombre": "TST GUERLAIN LE PETITE ROBE NOIRE LEGERE EDP 100 ML",
       "precio": "64,00 €",
@@ -4580,12 +4574,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chloe-nomade-lumiere-d-egypte-edp-75-ml.html",
       "en_stock": true
     },
-    "tst-burberry-goddess-intense-edp-100-ml": {
-      "nombre": "TST BURBERRY GODDESS INTENSE EDP 100 ML",
-      "precio": "65,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-burberry-goddess-intense-edp-100-ml.html",
-      "en_stock": true
-    },
     "tst-4711-acqua-colonia-intense-floral-fields-of-ireland-edc-170-ml": {
       "nombre": "TST 4711 ACQUA COLONIA INTENSE FLORAL FIELDS OF IRELAND EDC...",
       "precio": "14,00 €",
@@ -5132,22 +5120,10 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-issey-miyake-l-eau-d-issey-solar-violet-edt-intense-100-ml.html",
       "en_stock": true
     },
-    "tst-jpg-la-belle-paradise-garden-edp-100ml": {
-      "nombre": "TST JPG LA BELLE PARADISE GARDEN EDP 100ml",
-      "precio": "59,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-jpg-la-belle-paradise-garden-edp-100ml.html",
-      "en_stock": true
-    },
     "tst-loewe-solo-ella-elixir-100-ml": {
       "nombre": "TST LOEWE SOLO ELLA ELIXIR 100 ML",
       "precio": "79,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-solo-ella-elixir-100-ml.html",
-      "en_stock": true
-    },
-    "tst-ralph-lauren-ralph-edt-50-ml": {
-      "nombre": "TST RALPH LAUREN RALPH EDT 50 ML",
-      "precio": "29,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-ralph-lauren-ralph-edt-50-ml.html",
       "en_stock": true
     },
     "tst-givenchy-irresistible-very-floral-edp-80-ml": {
@@ -5160,6 +5136,12 @@
       "nombre": "TST GIVENCHY L'INTERDIT ROUGE ULTIME EDP 80 ML",
       "precio": "62,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-givenchy-l-interdit-rouge-ultime-edp-80-ml.html",
+      "en_stock": true
+    },
+    "tst-givenchy-irresistible-rose-velvet-edp-80-ml": {
+      "nombre": "TST GIVENCHY IRRESISTIBLE ROSE VELVET EDP 80 ML",
+      "precio": "49,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-givenchy-irresistible-rose-velvet-edp-80-ml.html",
       "en_stock": true
     },
     "tst-gucci-bloom-intense-edp-100-ml": {
