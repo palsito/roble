@@ -302,6 +302,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-aire-loewe-fantasia-edt-125-ml-.html",
       "en_stock": true
     },
+    "tst-chanel-coco-mademoiselle-intense-edp-100-ml": {
+      "nombre": "TST CHANEL COCO MADEMOISELLE INTENSE EDP 100 ML",
+      "precio": "110,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-coco-mademoiselle-intense-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-elie-saab-le-parfum-intense-edp-90-ml": {
       "nombre": "TST ELIE SAAB LE PARFUM INTENSE EDP 90 ML",
       "precio": "46,00 €",
@@ -1746,6 +1752,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-prada-infusion-d-ylang-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-prada-luna-rossa-ocean-le-parfum-100-ml": {
+      "nombre": "TST PRADA LUNA ROSSA OCEAN LE PARFUM 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-prada-luna-rossa-ocean-le-parfum-100-ml.html",
+      "en_stock": true
+    },
     "tst-xerjoff-erba-pura-edp-100-mls": {
       "nombre": "TST XERJOFF ERBA PURA EDP 100 ML",
       "precio": "179,00 €",
@@ -1834,6 +1846,12 @@
       "nombre": "TST LOEWE PAULA'S IBIZA COSMIC EDP 100 ML",
       "precio": "79,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-paula-s-ibiza-cosmic-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-loewe-paula-s-ibiza-eclectic-edt-100-ml": {
+      "nombre": "TST LOEWE PAULA'S IBIZA ECLECTIC EDT 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-paula-s-ibiza-eclectic-edt-100-ml.html",
       "en_stock": true
     },
     "tst-daniel-josier-history-in-drops-volume-ii-edp-50-ml": {
@@ -1930,6 +1948,12 @@
       "nombre": "TST FRANCESCA BIANCHI ETRUSCAN WATER EXTRAIT DE PARFUM 30 ML",
       "precio": "67,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/francesca-bianchi-etruscan-water-extrait-de-parfum-30-ml-regular.html",
+      "en_stock": true
+    },
+    "tst-angel-schlesser-citrusy-magnolia-edt-100-ml": {
+      "nombre": "TST ANGEL SCHLESSER CITRUSY MAGNOLIA EDT 100 ML",
+      "precio": "14,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-citrusy-magnolia-edt-100-ml.html",
       "en_stock": true
     },
     "tst-issey-miyake-l-eau-d-issey-pour-homme-solar-lavender-edt-intense-100-ml": {
@@ -2963,15 +2987,21 @@
       "precio": "43,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-versace-versace-pour-homme-edt-100-ml-tst.html",
       "en_stock": true
-    },
-    "tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst": {
-      "nombre": "TST ZADIG & VOLTAIRE ZADIG & VOLTAIRE THIS IS HIM EDT 100 ML",
-      "precio": "44,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-zadig-voltaire-zadig-voltaire-this-is-him-edt-100-ml-tst.html",
-      "en_stock": true
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-britney-spears-midnight-fantasy-edp-100-mlss": {
+      "nombre": "TST BRITNEY SPEARS MIDNIGHT FANTASY EDP 100 ML",
+      "precio": "18,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-britney-spears-midnight-fantasy-edp-100-mlss.html",
+      "en_stock": true
+    },
+    "tst-britney-spears-fantasy-edp-100-mlss": {
+      "nombre": "TST BRITNEY SPEARS  FANTASY EDP 100 ML",
+      "precio": "18,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-britney-spears-fantasy-edp-100-mlss.html",
+      "en_stock": true
+    },
     "tst-m-micallef-ylang-in-gold-edition-speciale-edp-100-mlsss": {
       "nombre": "TST M. MICALLEF YLANG IN GOLD EDP 100 ML",
       "precio": "99,00 €",
@@ -3914,6 +3944,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tous-kaos-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-yves-saint-laurent-libre-berry-crush-edp-90ml": {
+      "nombre": "TST YVES SAINT LAURENT LIBRE BERRY CRUSH EDP 90ML",
+      "precio": "79,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-yves-saint-laurent-libre-berry-crush-edp-90ml.html",
+      "en_stock": true
+    },
     "pantheon-roma-notte-d-amore-exdp-50-ml-regular": {
       "nombre": "PANTHEON ROMA NOTTE D'AMORE ExDP 50 ML REGULAR",
       "precio": "79,00 €",
@@ -4748,6 +4784,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-paula-s-ibiza-cosmic-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-loewe-paula-s-ibiza-eclectic-edt-100-ml": {
+      "nombre": "TST LOEWE PAULA'S IBIZA ECLECTIC EDT 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-paula-s-ibiza-eclectic-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-giorgio-armani-armani-si-passione-eclat-edp-100-ml": {
       "nombre": "TST GIORGIO ARMANI ARMANI SI PASSIONE ECLAT EDP 100 ML",
       "precio": "64,00 €",
@@ -4866,6 +4908,12 @@
       "nombre": "TST FRANCESCA BIANCHI ETRUSCAN WATER EXTRAIT DE PARFUM 30 ML",
       "precio": "67,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/francesca-bianchi-etruscan-water-extrait-de-parfum-30-ml-regular.html",
+      "en_stock": true
+    },
+    "tst-angel-schlesser-citrusy-magnolia-edt-100-ml": {
+      "nombre": "TST ANGEL SCHLESSER CITRUSY MAGNOLIA EDT 100 ML",
+      "precio": "14,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-angel-schlesser-citrusy-magnolia-edt-100-ml.html",
       "en_stock": true
     },
     "tst-issey-miyake-l-eau-d-issey-solar-violet-edt-intense-100-ml": {
@@ -5786,6 +5834,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-elie-saab-le-parfum-in-white-edp-90-mll.html",
       "en_stock": true
     },
+    "tst-tous-tous-edt-90-ml-tstt": {
+      "nombre": "TST TOUS TOUS PLATA EDT 90 ML",
+      "precio": "32,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tous-tous-edt-90-ml-tstt.html",
+      "en_stock": true
+    },
     "tst-miu-miu-edp-100-ml-": {
       "nombre": "TST MIU MIU  EDP 100 ML",
       "precio": "54,00 €",
@@ -5826,6 +5880,12 @@
       "nombre": "TST VERSACE DYLAN BLUE WOMAN EDP 100 ML",
       "precio": "48,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-dylan-blue-woman-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-chanel-coco-mademoiselle-intense-edp-100-ml": {
+      "nombre": "TST CHANEL COCO MADEMOISELLE INTENSE EDP 100 ML",
+      "precio": "110,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chanel-coco-mademoiselle-intense-edp-100-ml.html",
       "en_stock": true
     },
     "tst-sisley-izia-edp-100-ml-": {
@@ -6258,6 +6318,12 @@
       "nombre": "TST GUCCI  BAMBOO EDP 75 ML",
       "precio": "43,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-gucci-bamboo-edp-75-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-guerlain-le-petite-robe-noire-edp-100-ml-tst": {
+      "nombre": "TST GUERLAIN LE PETITE ROBE NOIRE  EDP 100 ML",
+      "precio": "64,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-le-petite-robe-noire-edp-100-ml-tst.html",
       "en_stock": true
     },
     "tst-hermes-24-faubourg-edp-100-ml-tst": {
