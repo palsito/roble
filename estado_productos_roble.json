@@ -1,5 +1,11 @@
 {
   "https://elrobleperfumado.com/perfumes-nicho": {
+    "tst-francesca-bianchi-byzantine-amber-extrait-de-parfum-30-ml": {
+      "nombre": "TST FRANCESCA BIANCHI BYZANTINE AMBER EXTRAIT DE PARFUM 30 ML",
+      "precio": "74,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-francesca-bianchi-byzantine-amber-extrait-de-parfum-30-ml.html",
+      "en_stock": true
+    },
     "rosendo-mateu-4-edp-100-ml-regular": {
       "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
       "precio": "79,00 €",
@@ -64,12 +70,6 @@
       "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
       "precio": "54,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-soleil-d-italie-edp-60-ml-regular.html",
-      "en_stock": true
-    },
-    "mancera-choco-violette-edp-60-ml-regular": {
-      "nombre": "MANCERA CHOCO VIOLETTE EDP 60 ML REGULAR",
-      "precio": "54,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-choco-violette-edp-60-ml-regular.html",
       "en_stock": true
     }
   },
@@ -474,6 +474,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-hombre": {
+    "tst-francesca-bianchi-byzantine-amber-extrait-de-parfum-30-ml": {
+      "nombre": "TST FRANCESCA BIANCHI BYZANTINE AMBER EXTRAIT DE PARFUM 30 ML",
+      "precio": "74,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-francesca-bianchi-byzantine-amber-extrait-de-parfum-30-ml.html",
+      "en_stock": true
+    },
     "christian-dior-fahrenheit-edt-200-ml-regular": {
       "nombre": "CHRISTIAN DIOR FAHRENHEIT EDT 200 ML REGULAR",
       "precio": "129,00 €",
@@ -1704,6 +1710,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carthusia-mediterraneo-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-carthusia-terra-mia-edp-100-ml": {
+      "nombre": "TST CARTHUSIA TERRA MIA EDP 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-carthusia-terra-mia-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-xerjoff-erba-gold-edp-100-ml": {
       "nombre": "TST XERJOFF ERBA GOLD EDP 100 ML",
       "precio": "179,00 €",
@@ -1918,6 +1930,12 @@
       "nombre": "TST CLIVE CHRISTIAN ORIGINAL COLECTION X MASCULINE PERFUME 50 ML",
       "precio": "189,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-clive-christian-original-colection-x-masculine-perfume-50-ml.html",
+      "en_stock": true
+    },
+    "francesca-bianchi-etruscan-water-extrait-de-parfum-30-ml-regular": {
+      "nombre": "TST FRANCESCA BIANCHI ETRUSCAN WATER EXTRAIT DE PARFUM 30 ML",
+      "precio": "67,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/francesca-bianchi-etruscan-water-extrait-de-parfum-30-ml-regular.html",
       "en_stock": true
     },
     "tst-issey-miyake-l-eau-d-issey-pour-homme-solar-lavender-edt-intense-100-ml": {
@@ -2948,6 +2966,12 @@
     }
   },
   "https://elrobleperfumado.com/perfumes-mujer": {
+    "tst-francesca-bianchi-byzantine-amber-extrait-de-parfum-30-ml": {
+      "nombre": "TST FRANCESCA BIANCHI BYZANTINE AMBER EXTRAIT DE PARFUM 30 ML",
+      "precio": "74,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-francesca-bianchi-byzantine-amber-extrait-de-parfum-30-ml.html",
+      "en_stock": true
+    },
     "tst-guerlain-le-petite-robe-noire-edp-100-mls": {
       "nombre": "TST GUERLAIN LE PETITE ROBE NOIRE  EDP 100 ML",
       "precio": "64,00 €",
@@ -4454,6 +4478,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carthusia-mediterraneo-edp-100-ml.html",
       "en_stock": true
     },
+    "tst-carthusia-terra-mia-edp-100-ml": {
+      "nombre": "TST CARTHUSIA TERRA MIA EDP 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-carthusia-terra-mia-edp-100-ml.html",
+      "en_stock": true
+    },
     "tst-loewe-aura-sport-edp-120-ml": {
       "nombre": "TST LOEWE AURA SPORT EDP 120 ML",
       "precio": "49,00 €",
@@ -4830,6 +4860,12 @@
       "nombre": "TST CAROLINA HERRERA GOOD GIRL BLUSH ELIXIR 80 ML",
       "precio": "72,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-carolina-herrera-good-girl-blush-elixir-80-ml.html",
+      "en_stock": true
+    },
+    "francesca-bianchi-etruscan-water-extrait-de-parfum-30-ml-regular": {
+      "nombre": "TST FRANCESCA BIANCHI ETRUSCAN WATER EXTRAIT DE PARFUM 30 ML",
+      "precio": "67,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/francesca-bianchi-etruscan-water-extrait-de-parfum-30-ml-regular.html",
       "en_stock": true
     },
     "tst-issey-miyake-l-eau-d-issey-solar-violet-edt-intense-100-ml": {
