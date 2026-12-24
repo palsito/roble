@@ -1122,12 +1122,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-simone-andreoli-born-from-fire-edp-intense-100-ml.html",
       "en_stock": true
     },
-    "tst-lorenzo-pazzaglia-pax-exdp-50-ml": {
-      "nombre": "TST LORENZO PAZZAGLIA PAX ExDP 50 ML",
-      "precio": "99,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-lorenzo-pazzaglia-pax-exdp-50-ml.html",
-      "en_stock": true
-    },
     "mancera-tonka-cola-edp-60-ml-regular": {
       "nombre": "MANCERA TONKA COLA EDP 60 ML REGULAR",
       "precio": "59,00 €",
@@ -1438,6 +1432,12 @@
       "nombre": "TST LORENZO PAZZAGLIA CARBONARA ExDP 50 ML",
       "precio": "99,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-lorenzo-pazzaglia-carbonara-exdp-50-ml.html",
+      "en_stock": true
+    },
+    "tst-lorenzo-pazzaglia-bloody-smoke-exdp-50-ml": {
+      "nombre": "TST LORENZO PAZZAGLIA BLOODY SMOKE ExDP 50 ML",
+      "precio": "99,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-lorenzo-pazzaglia-bloody-smoke-exdp-50-ml.html",
       "en_stock": true
     },
     "tst-tom-ford-noir-extreme-edp-100-ml": {
