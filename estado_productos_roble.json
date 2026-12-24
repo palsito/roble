@@ -2388,6 +2388,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-mancera-aoud-lemon-mint-edp-120-ml.html",
       "en_stock": true
     },
+    "tst-kenzo-homme-intense-edt-110-ml": {
+      "nombre": "TST KENZO HOMME INTENSE EDT 110 ML",
+      "precio": "45,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-kenzo-homme-intense-edt-110-ml.html",
+      "en_stock": true
+    },
     "tst-daniel-josier-vetiver-edp-100-ml": {
       "nombre": "TST DANIEL JOSIER VETIVER EDP 100 ML",
       "precio": "68,00 €",
@@ -3696,12 +3702,6 @@
       "nombre": "TST INITIO MAGNETIC BLEND 7 EDP 90 ML",
       "precio": "139,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-initio-magnetic-blend-7-edp-90-ml.html",
-      "en_stock": true
-    },
-    "tst-christian-dior-j-adore-intense-parfum-100-ml": {
-      "nombre": "TST CHRISTIAN DIOR J'ADORE INTENSE PARFUM 100 ML",
-      "precio": "94,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-j-adore-intense-parfum-100-ml.html",
       "en_stock": true
     },
     "tst-moschino-toy-2-yummy-edp-100-ml": {
