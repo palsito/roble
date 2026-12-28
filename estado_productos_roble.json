@@ -12,12 +12,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-francesca-bianchi-byzantine-amber-extrait-de-parfum-30-ml.html",
       "en_stock": true
     },
-    "rosendo-mateu-4-edp-100-ml-regular": {
-      "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
-      "precio": "79,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-4-edp-100-ml-regular.html",
-      "en_stock": true
-    },
     "tst-montale-herbal-aquatica-edp-100-ml": {
       "nombre": "TST MONTALE HERBAL AQUATICA EDP 100 ML",
       "precio": "69,00 €",
@@ -70,6 +64,12 @@
       "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
       "precio": "49,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
+      "en_stock": true
+    },
+    "mancera-soleil-d-italie-edp-60-ml-regular": {
+      "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
+      "precio": "54,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-soleil-d-italie-edp-60-ml-regular.html",
       "en_stock": true
     }
   },
@@ -514,12 +514,6 @@
       "nombre": "TST CARON POUR UN HOMME DE CARON EDT 75 ML TST",
       "precio": "39,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-caron-pour-un-homme-de-caron-edt-75-ml-tst.html",
-      "en_stock": true
-    },
-    "rosendo-mateu-4-edp-100-ml-regular": {
-      "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
-      "precio": "79,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-4-edp-100-ml-regular.html",
       "en_stock": true
     },
     "tst-valentino-v-vendetta-uomo-edp-90-ml": {
@@ -2478,12 +2472,6 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-loewe-esencia-pour-homme-edt-100-ml-nuevo-formato.html",
       "en_stock": true
     },
-    "rosendo-mateu-2-edp-100-ml-regular": {
-      "nombre": "ROSENDO MATEU 2 EDP 100 ML REGULAR",
-      "precio": "79,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-2-edp-100-ml-regular.html",
-      "en_stock": true
-    },
     "tst-givenchy-gentleman-boisee-edp-100-ml": {
       "nombre": "TST GIVENCHY GENTLEMAN BOISEE EDP 100 ML",
       "precio": "45,00 €",
@@ -3090,12 +3078,6 @@
       "nombre": "TST GUERLAIN LE PETITE ROBE NOIRE  EDP 100 ML",
       "precio": "64,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-le-petite-robe-noire-edp-100-mls.html",
-      "en_stock": true
-    },
-    "rosendo-mateu-4-edp-100-ml-regular": {
-      "nombre": "ROSENDO MATEU 4 EDP 100 ML REGULAR",
-      "precio": "79,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-4-edp-100-ml-regular.html",
       "en_stock": true
     },
     "tst-hugo-boss-boss-bottled-beyond-woman-edp-100-ml": {
@@ -5532,12 +5514,6 @@
       "nombre": "TST LOEWE AIRE EDT 100 ML",
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-loewe-aire-edt-100-ml.html",
-      "en_stock": true
-    },
-    "rosendo-mateu-2-edp-100-ml-regular": {
-      "nombre": "ROSENDO MATEU 2 EDP 100 ML REGULAR",
-      "precio": "79,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/rosendo-mateu-2-edp-100-ml-regular.html",
       "en_stock": true
     },
     "tst-hermes-l-ombre-des-merveilles-edp-100-ml": {
