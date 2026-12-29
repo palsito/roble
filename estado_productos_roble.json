@@ -182,6 +182,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-light-blue-pour-homme-capri-in-love-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-guerlain-samsara-edt-100-ml": {
+      "nombre": "TST GUERLAIN SAMSARA EDT 100 ML",
+      "precio": "62,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-samsara-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-loewe-aura-sport-edp-120-ml": {
       "nombre": "TST LOEWE AURA SPORT EDP 120 ML",
       "precio": "49,00 €",
@@ -790,6 +796,12 @@
       "nombre": "TST THE MERCHANT OF VENICE BYZANTIUM SAFFRON EDP 100 ML",
       "precio": "79,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-the-merchant-of-venice-byzantium-saffron-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-giorgio-armani-stronger-with-you-powerfully-edp-100-ml": {
+      "nombre": "TST GIORGIO ARMANI STRONGER WITH YOU POWERFULLY EDP 100 ML",
+      "precio": "62,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-giorgio-armani-stronger-with-you-powerfully-edp-100-ml.html",
       "en_stock": true
     },
     "mancera-ombre-tonka-edp-120-ml-regular": {
@@ -4394,6 +4406,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-angel-schlesser-femme-naturelle-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-guerlain-samsara-edt-100-ml": {
+      "nombre": "TST GUERLAIN SAMSARA EDT 100 ML",
+      "precio": "62,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-guerlain-samsara-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-trussardi-goccia-a-goccia-edp-50-ml": {
       "nombre": "TST TRUSSARDI GOCCIA A GOCCIA EDP 50 ML",
       "precio": "19,00 €",
@@ -6146,6 +6164,12 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-christian-dior-escale-a-portofino-edt-125-ml.html",
       "en_stock": true
     },
+    "tst-chloe-chloe-edp-75-ml": {
+      "nombre": "TST CHLOE CHLOE EDP 75 ML",
+      "precio": "57,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-chloe-chloe-edp-75-ml.html",
+      "en_stock": true
+    },
     "tst-hugo-boss-boss-ma-vie-edp-75-ml": {
       "nombre": "TST HUGO BOSS BOSS MA VIE EDP 75 ML",
       "precio": "32,00 €",
@@ -6486,6 +6510,12 @@
       "nombre": "TST TOUS TOUS EDP 90 ML",
       "precio": "34,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/tst-tous-tous-edp-90-ml-tst.html",
+      "en_stock": true
+    },
+    "tst-versace-bright-crystal-edt-90-ml-tst": {
+      "nombre": "TST VERSACE BRIGHT CRYSTAL EDT 90 ML",
+      "precio": "44,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/tst-versace-bright-crystal-edt-90-ml-tst.html",
       "en_stock": true
     }
   }
