@@ -66,10 +66,10 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-vetiver-sensuel-edp-60-ml-regular.html",
       "en_stock": true
     },
-    "mancera-wild-fruits-edp-60-ml-regular": {
-      "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
+    "mancera-soleil-d-italie-edp-60-ml-regular": {
+      "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
+      "precio": "54,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-soleil-d-italie-edp-60-ml-regular.html",
       "en_stock": true
     }
   },
@@ -406,12 +406,6 @@
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-creed-himalaya-edp-100-ml.html",
       "en_stock": true
     },
-    "mancera-wild-fruits-edp-60-ml-regular": {
-      "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
-      "en_stock": true
-    },
     "mancera-soleil-d-italie-edp-60-ml-regular": {
       "nombre": "MANCERA SOLEIL D'ITALIE EDP 60 ML REGULAR",
       "precio": "54,00 €",
@@ -470,6 +464,12 @@
       "nombre": "TST PREMIERE NOTE JAVA WOOD EDP 100 ML",
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-nicho/tst-premiere-note-java-wood-edp-100-ml.html",
+      "en_stock": true
+    },
+    "tst-premiere-note-orange-calabria-edp-100-ml": {
+      "nombre": "TST PREMIERE NOTE ORANGE CALABRIA EDP 100 ML",
+      "precio": "59,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-nicho/tst-premiere-note-orange-calabria-edp-100-ml.html",
       "en_stock": true
     }
   },
@@ -618,12 +618,6 @@
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-vetiver-sensuel-edp-60-ml-regular.html",
       "en_stock": true
     },
-    "mancera-wild-fruits-edp-60-ml-regular": {
-      "nombre": "MANCERA WILD FRUITS EDP 60 ML REGULAR",
-      "precio": "49,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-wild-fruits-edp-60-ml-regular.html",
-      "en_stock": true
-    },
     "mancera-choco-violette-edp-60-ml-regular": {
       "nombre": "MANCERA CHOCO VIOLETTE EDP 60 ML REGULAR",
       "precio": "54,00 €",
@@ -640,12 +634,6 @@
       "nombre": "MANCERA JARDIN EXCLUSIF EDP 60 ML REGULAR",
       "precio": "59,00 €",
       "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-jardin-exclusif-edp-60-ml-regular.html",
-      "en_stock": true
-    },
-    "mancera-sicily-edp-60-ml-regular": {
-      "nombre": "MANCERA SICILY EDP 60 ML REGULAR",
-      "precio": "59,00 €",
-      "url": "https://elrobleperfumado.com/perfumes-mujer/mancera-sicily-edp-60-ml-regular.html",
       "en_stock": true
     },
     "tst-montblanc-legend-edp-100-ml": {
@@ -1482,6 +1470,12 @@
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-mandarina-duck-mandariners-for-him-edt-100-ml.html",
       "en_stock": true
     },
+    "tst-mandarina-duck-for-him-edt-100-ml": {
+      "nombre": "TST MANDARINA DUCK FOR HIM EDT 100 ML",
+      "precio": "9,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-mandarina-duck-for-him-edt-100-ml.html",
+      "en_stock": true
+    },
     "tst-tom-ford-tuscan-leather-edp-50-ml": {
       "nombre": "TST TOM FORD TUSCAN LEATHER EDP 50 ML",
       "precio": "149,00 €",
@@ -1552,6 +1546,12 @@
       "nombre": "TST DOLCE & GABBANA K BY DOLCE & GABBANA PARFUM 100 ML",
       "precio": "53,00 €",
       "url": "https://elrobleperfumado.com/perfumes-hombre/tst-dolce-gabbana-k-by-dolce-gabbana-parfum-100-ml.html",
+      "en_stock": true
+    },
+    "tst-tom-ford-black-orchid-edp-100-ml": {
+      "nombre": "TST TOM FORD BLACK ORCHID EDP 100 ML",
+      "precio": "119,00 €",
+      "url": "https://elrobleperfumado.com/perfumes-hombre/tst-tom-ford-black-orchid-edp-100-ml.html",
       "en_stock": true
     },
     "tst-armani-prive-magenta-tanzanite-edp-100-ml": {
